@@ -1,0 +1,3096 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="古文単語330">
+  <meta name="theme-color" content="#FAF8F4">
+  <link rel="icon" type="image/png" href="data:image/png;base64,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">
+  <title>古文単語330 単語カード</title>
+  <style>
+    :root {
+      --bg-paper: #FAF8F4;
+      --bg-muted: #EFECE6;
+      --bg-soft: #F5F2EB;
+      --surface: #FFFFFF;
+      --ink: #1F242D;
+      --ink-sub: #374151;
+      --ink-muted: #5C6470;
+      --ink-light: #8C93A0;
+      --ink-faint: #9CA3AF;
+      --vermilion: #C44536;
+      --vermilion-soft: #FDF2F0;
+      --indigo: #2B4570;
+      --indigo-dark: #1F3457;
+      --indigo-soft: #EEF2F8;
+      --emerald: #059669;
+      --emerald-dark: #047857;
+      --emerald-soft: #ECFDF5;
+      --emerald-border: #A7F3D0;
+      --red: #DC2626;
+      --red-dark: #B91C1C;
+      --red-soft: #FEF2F2;
+      --red-soft-2: #FEE2E2;
+      --red-border: #FECACA;
+      --amber: #D97706;
+      --amber-dark: #B45309;
+      --amber-soft: #FEF3C7;
+      --amber-border: #FDE68A;
+      --border: #E5E0D8;
+      --border-strong: #D6D0C4;
+      --shadow-sm: 0 1px 2px rgba(31, 36, 45, 0.05);
+      --shadow-card: 0 10px 30px -12px rgba(31, 36, 45, 0.12), 0 2px 6px rgba(31, 36, 45, 0.04);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      background-color: var(--bg-paper);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+      line-height: 1.5;
+      -webkit-tap-highlight-color: transparent;
+      overflow-x: hidden;
+    }
+
+    button, input, select {
+      font: inherit;
+      color: inherit;
+    }
+    button {
+      cursor: pointer;
+      border: none;
+      background: none;
+      padding: 0;
+    }
+    button:disabled {
+      opacity: 0.35;
+      pointer-events: none;
+    }
+    h1, h2, h3, p, ol { margin: 0; }
+    ol { list-style: none; padding: 0; }
+    .hidden { display: none !important; }
+    .tabular-nums { font-variant-numeric: tabular-nums; }
+    .font-serif-jp {
+      font-family: "Hiragino Mincho ProN", "Yu Mincho", "Georgia", serif;
+    }
+    .whitespace-nowrap { white-space: nowrap; }
+    .truncate { overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+    /* Header */
+    .app-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: rgba(250, 248, 244, 0.96);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--border);
+    }
+    .header-inner {
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .brand-btn {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      min-width: 0;
+      text-align: left;
+    }
+    .brand-badge {
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: var(--indigo);
+      color: #fff;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: 700;
+      font-size: 13px;
+      flex-shrink: 0;
+      transition: background 0.15s;
+    }
+    .brand-btn:hover .brand-badge { background: var(--indigo-dark); }
+    .brand-title {
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+    }
+
+    .nav-tabs {
+      display: flex;
+      align-items: center;
+      background: var(--bg-muted);
+      padding: 3px;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+    .nav-tab {
+      padding: 6px 10px;
+      font-size: 11px;
+      font-weight: 600;
+      border-radius: 8px;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+    }
+    .nav-tab:hover { color: var(--ink); }
+    .nav-tab.is-active {
+      background: var(--surface);
+      color: var(--ink);
+      box-shadow: var(--shadow-sm);
+    }
+
+    /* Main Container */
+    .app-main {
+      flex: 1;
+      width: 100%;
+      max-width: 896px;
+      margin: 0 auto;
+      padding: 16px 12px 28px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+
+    /* Section Layouts */
+    .section-col {
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+    }
+    .card-section {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      max-width: 768px;
+      width: 100%;
+      margin: 0 auto;
+    }
+    .list-section {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+    }
+
+    /* Lobby */
+    .section-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 0 4px;
+    }
+    .section-label {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: var(--ink-muted);
+    }
+    .section-meta {
+      font-size: 11px;
+      color: var(--ink-light);
+    }
+    .btn-row {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .review-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .review-card {
+      background: var(--surface);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      border: 1px solid var(--border);
+    }
+    .review-card-wrong { border-color: var(--red-border); }
+    .review-card-bm { border-color: var(--amber-border); }
+
+    .review-card-top {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      min-width: 0;
+    }
+    .review-icon {
+      width: 40px;
+      height: 40px;
+      border-radius: 12px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      font-weight: 800;
+      font-size: 18px;
+    }
+    .review-icon-wrong { background: var(--red-soft); color: var(--red); }
+    .review-icon-bm { background: var(--amber-soft); color: var(--amber); }
+
+    .review-title-row {
+      font-size: 15px;
+      font-weight: 700;
+      color: var(--ink);
+      display: flex;
+      align-items: baseline;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+    .count-wrong { font-size: 14px; font-weight: 800; color: var(--red); }
+    .count-bm { font-size: 14px; font-weight: 800; color: var(--amber-dark); }
+    .review-sub { font-size: 12px; color: var(--ink-muted); margin-top: 1px; }
+
+    /* Chapters Grid */
+    .chapters-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 12px;
+    }
+    .chapter-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 12px;
+      transition: border-color 0.15s;
+    }
+    .chapter-card:hover { border-color: rgba(43, 69, 112, 0.45); }
+    .chapter-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .chapter-pill {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--indigo-soft);
+      color: var(--indigo);
+    }
+    .chapter-stat { font-size: 11px; font-weight: 700; color: var(--ink-muted); }
+    .chapter-mid {
+      margin-top: 8px;
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .chapter-range {
+      font-size: 18px;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+    }
+    .chapter-badges {
+      display: flex;
+      align-items: center;
+      gap: 6px;
+      font-size: 11px;
+      font-weight: 700;
+    }
+    .bar-track {
+      margin-top: 8px;
+      width: 100%;
+      height: 6px;
+      background: var(--bg-muted);
+      border-radius: 999px;
+      overflow: hidden;
+      display: flex;
+    }
+    .bar-green { height: 100%; background: var(--emerald); transition: width 0.25s; }
+    .bar-red { height: 100%; background: var(--red); transition: width 0.25s; }
+
+    /* Buttons */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 5px;
+      font-weight: 700;
+      border-radius: 12px;
+      transition: background 0.15s, border-color 0.15s, transform 0.1s;
+      white-space: nowrap;
+    }
+    .btn:active { transform: scale(0.98); }
+    .btn-sm { padding: 8px 10px; font-size: 12px; }
+    .btn-xs { padding: 6px 10px; font-size: 12px; }
+    .btn-flex { flex: 1; }
+    .btn-indigo { background: var(--indigo); color: #fff; }
+    .btn-indigo:hover { background: var(--indigo-dark); }
+    .btn-indigo-soft { background: var(--indigo-soft); color: var(--indigo); }
+    .btn-indigo-soft:hover { background: #DFE7F4; }
+    .btn-red { background: var(--red); color: #fff; }
+    .btn-red:hover { background: var(--red-dark); }
+    .btn-red-soft { background: var(--red-soft); color: var(--red); border: 1px solid var(--red-border); }
+    .btn-red-soft:hover { background: var(--red-soft-2); }
+    .btn-red-tint { background: var(--red-soft-2); color: var(--red-dark); }
+    .btn-red-tint:hover { background: var(--red-border); }
+    .btn-amber { background: var(--amber); color: #fff; }
+    .btn-amber:hover { background: var(--amber-dark); }
+    .btn-amber-soft { background: var(--amber-soft); color: var(--amber-dark); }
+    .btn-amber-soft:hover { background: var(--amber-border); }
+    .btn-emerald { background: var(--emerald); color: #fff; }
+    .btn-emerald:hover { background: var(--emerald-dark); }
+    .btn-neutral { background: var(--bg-paper); color: var(--ink-muted); border: 1px solid var(--border); }
+    .btn-neutral:hover { background: var(--bg-muted); color: var(--ink); }
+    .btn-surface { background: var(--surface); color: var(--ink-muted); border: 1px solid var(--border); }
+    .btn-surface:hover { background: var(--bg-soft); color: var(--ink); }
+    .btn-muted { background: var(--bg-muted); color: var(--ink); }
+    .btn-muted:hover { background: var(--border); }
+
+    /* Toolbar in Card Mode */
+    .toolbar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 8px 10px;
+      box-shadow: var(--shadow-sm);
+    }
+    .toolbar-group {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+    }
+    .range-label {
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--indigo);
+      margin-right: 2px;
+      white-space: nowrap;
+    }
+    .chip-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 4px 8px;
+      border-radius: 8px;
+      font-size: 11px;
+      font-weight: 600;
+      border: 1px solid var(--border);
+      color: var(--ink-muted);
+      background: transparent;
+      white-space: nowrap;
+      transition: background 0.15s, border-color 0.15s, color 0.15s;
+    }
+    .chip-btn:hover { background: var(--bg-paper); }
+    .chip-count {
+      padding: 0 6px;
+      border-radius: 999px;
+      background: var(--bg-muted);
+      color: var(--ink-muted);
+      font-size: 10px;
+    }
+    .chip-btn.active-amber { background: var(--amber-soft); border-color: #F59E0B; color: var(--amber-dark); }
+    .chip-btn.active-amber .chip-count { background: #F59E0B; color: #fff; }
+    .chip-btn.active-red { background: var(--red-soft); border-color: #F87171; color: var(--red); }
+    .chip-btn.active-red .chip-count { background: var(--red); color: #fff; }
+    .chip-btn.active-indigo { background: var(--indigo-soft); border-color: rgba(43, 69, 112, 0.4); color: var(--indigo); }
+    .chip-btn.active-vermilion { background: var(--vermilion-soft); border-color: rgba(196, 69, 54, 0.4); color: var(--vermilion); }
+
+    /* Progress & Score Bar */
+    .progress-wrap {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      padding: 0 4px;
+    }
+    .progress-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 12px;
+    }
+    .score-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 2px 8px;
+      border-radius: 999px;
+      font-weight: 700;
+      font-size: 12px;
+    }
+    .score-pill-ok { background: var(--emerald-soft); color: var(--emerald); }
+    .score-pill-ng { background: var(--red-soft); color: var(--red); }
+    .progress-track {
+      width: 100%;
+      height: 8px;
+      background: #E9E4DC;
+      border-radius: 999px;
+      overflow: hidden;
+    }
+    .progress-fill {
+      height: 100%;
+      background: var(--indigo);
+      border-radius: 999px;
+      transition: width 0.25s;
+    }
+
+    /* 3D Flip + Swipe Card */
+    .card-stage {
+      position: relative;
+      touch-action: none;
+      -webkit-user-select: none;
+      user-select: none;
+    }
+    .card-swipe-wrap {
+      position: relative;
+      will-change: transform, opacity;
+      transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.25s ease;
+    }
+    .card-swipe-wrap.is-dragging {
+      transition: none;
+      cursor: grabbing;
+    }
+    .card-scene { perspective: 1200px; }
+    .card-inner {
+      position: relative;
+      width: 100%;
+      min-height: 320px;
+      transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+      transform-style: preserve-3d;
+      cursor: grab;
+    }
+    .card-inner.is-flipped { transform: rotateY(180deg); }
+    .card-face {
+      position: absolute;
+      inset: 0;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      border-radius: 20px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      box-shadow: var(--shadow-card);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 16px 18px;
+    }
+    .card-face-back {
+      transform: rotateY(180deg);
+      background: linear-gradient(180deg, #FFFFFF 0%, #FDFBF7 100%);
+    }
+    .card-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .card-tags {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+    .num-badge-front {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--indigo-soft);
+      color: var(--indigo);
+    }
+    .num-badge-back {
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      padding: 4px 10px;
+      border-radius: 8px;
+      background: var(--vermilion-soft);
+      color: var(--vermilion);
+    }
+    .side-tag { font-size: 11px; font-weight: 500; color: var(--ink-light); }
+    .status-badge {
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    .status-badge-ok { background: var(--emerald-soft); color: var(--emerald); }
+    .status-badge-ng { background: var(--red-soft); color: var(--red); }
+
+    .bm-toggle-btn {
+      padding: 8px;
+      margin: -8px -8px 0 0;
+      border-radius: 999px;
+      color: var(--ink-faint);
+      transition: background 0.15s, color 0.15s;
+    }
+    .bm-toggle-btn:hover { background: rgba(254, 243, 199, 0.7); }
+    .bm-toggle-btn.is-bm { color: var(--amber); }
+
+    .card-body-front {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 16px 4px;
+      overflow-y: auto;
+    }
+    .front-main-word {
+      font-size: 36px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.35;
+      letter-spacing: 0.03em;
+      word-break: break-word;
+      max-width: 100%;
+    }
+    .front-main-meaning {
+      font-size: 21px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.55;
+      word-break: break-word;
+      max-width: 100%;
+    }
+    .card-body-back {
+      flex: 1;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 10px 4px;
+      overflow-y: auto;
+      max-height: 250px;
+    }
+    .back-word-ref {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink-light);
+      margin-bottom: 10px;
+    }
+    .meanings-list {
+      width: 100%;
+      max-width: 500px;
+      text-align: left;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .meaning-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 20px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.5;
+    }
+    .meaning-num {
+      flex-shrink: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 999px;
+      background: var(--vermilion-soft);
+      color: var(--vermilion);
+      font-size: 14px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin-top: 2px;
+    }
+    .back-answer-word {
+      text-align: center;
+      font-size: 38px;
+      font-weight: 700;
+      color: var(--vermilion);
+      padding: 8px 0;
+    }
+    .card-hints {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      font-size: 10px;
+      color: var(--ink-faint);
+      padding-top: 4px;
+    }
+    .card-hints-center { color: #6B7280; font-weight: 600; }
+
+    /* Swipe Stamps */
+    .swipe-stamp {
+      position: absolute;
+      top: 20px;
+      z-index: 20;
+      padding: 5px 14px;
+      border-radius: 12px;
+      font-weight: 800;
+      font-size: 16px;
+      letter-spacing: 0.06em;
+      pointer-events: none;
+      opacity: 0;
+      border: 3px solid;
+      background: rgba(255, 255, 255, 0.94);
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+    }
+    .swipe-stamp-right { left: 20px; color: var(--emerald); border-color: var(--emerald); transform: rotate(-10deg); }
+    .swipe-stamp-left { right: 20px; color: var(--red); border-color: var(--red); transform: rotate(10deg); }
+
+    @keyframes fadeSlide {
+      from { opacity: 0.35; transform: scale(0.97) translateY(6px); }
+      to { opacity: 1; transform: scale(1) translateY(0); }
+    }
+    .card-animate { animation: fadeSlide 0.22s ease-out; }
+
+    /* Judge & Nav Controls */
+    .judge-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 8px;
+    }
+    .judge-btn {
+      padding: 12px 8px;
+      border-radius: 16px;
+      font-size: 13px;
+      font-weight: 700;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 4px;
+      box-shadow: var(--shadow-sm);
+      white-space: nowrap;
+      transition: background 0.15s, transform 0.1s;
+    }
+    .judge-btn:active { transform: scale(0.98); }
+    .judge-wrong { background: var(--red-soft); border: 1px solid var(--red-border); color: var(--red); }
+    .judge-wrong:hover { background: var(--red-soft-2); }
+    .judge-flip { background: var(--indigo); color: #fff; }
+    .judge-flip:hover { background: #22385C; }
+    .judge-correct { background: var(--emerald-soft); border: 1px solid var(--emerald-border); color: var(--emerald); }
+    .judge-correct:hover { background: #D1FAE5; }
+
+    .sub-nav-row {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding: 4px 4px 0;
+    }
+    .sub-nav-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      padding: 6px 10px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--ink-muted);
+      transition: background 0.15s, color 0.15s;
+    }
+    .sub-nav-btn:hover { background: var(--surface); color: var(--ink); }
+    .sub-nav-reset { color: var(--ink-light); }
+
+    .kbd-hints {
+      display: none;
+      align-items: center;
+      justify-content: center;
+      gap: 16px;
+      font-size: 11px;
+      color: var(--ink-light);
+      padding-top: 2px;
+    }
+    .kbd-hints kbd {
+      padding: 2px 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      font-size: 10px;
+      font-family: inherit;
+    }
+
+    /* Complete & Empty States */
+    .state-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 20px 16px;
+      text-align: center;
+      box-shadow: var(--shadow-sm);
+    }
+    .state-card-dashed { border-style: dashed; border-color: var(--border-strong); padding: 32px 16px; }
+    .state-icon {
+      width: 48px;
+      height: 48px;
+      margin: 0 auto 10px;
+      border-radius: 999px;
+      background: var(--indigo-soft);
+      color: var(--indigo);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    .state-icon-muted { background: var(--bg-muted); color: var(--ink-light); }
+    .complete-chapter-tag { font-size: 11px; font-weight: 700; color: var(--indigo); margin-bottom: 4px; }
+    .state-title { font-size: 16px; font-weight: 700; color: var(--ink); }
+    .state-desc { font-size: 12px; color: var(--ink-muted); margin-top: 6px; }
+    .complete-scores {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      max-width: 300px;
+      margin: 16px auto;
+    }
+    .score-box { border-radius: 12px; padding: 10px 8px; }
+    .score-box-ok { background: var(--emerald-soft); border: 1px solid var(--emerald-border); color: var(--emerald-dark); }
+    .score-box-ng { background: var(--red-soft); border: 1px solid var(--red-border); color: var(--red-dark); }
+    .score-box-label { font-size: 11px; font-weight: 600; }
+    .score-box-num { font-size: 24px; font-weight: 800; margin-top: 2px; }
+    .complete-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-bottom: 14px;
+    }
+    .complete-wrong-section {
+      text-align: left;
+      border-top: 1px solid var(--border);
+      padding-top: 14px;
+      margin-top: 8px;
+    }
+    .complete-wrong-heading { font-size: 12px; font-weight: 700; color: var(--red); margin-bottom: 8px; }
+    .complete-wrong-list {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      max-height: 224px;
+      overflow-y: auto;
+      padding-right: 2px;
+    }
+    .wrong-mini-item {
+      border-radius: 12px;
+      background: var(--bg-paper);
+      border: 1px solid var(--border);
+      padding: 8px 12px;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+
+    /* Word List & Red Sheet */
+    .list-header-box {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 12px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .list-header-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .list-title-wrap { display: flex; align-items: center; gap: 8px; }
+    .list-title { font-size: 15px; font-weight: 700; }
+    .list-count-badge {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 2px 8px;
+      border-radius: 999px;
+      background: var(--indigo-soft);
+      color: var(--indigo);
+    }
+    .mode-switch {
+      display: flex;
+      align-items: center;
+      background: var(--bg-muted);
+      padding: 2px;
+      border-radius: 12px;
+      flex-shrink: 0;
+    }
+    .mode-btn {
+      padding: 6px 12px;
+      border-radius: 9px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--ink-muted);
+      white-space: nowrap;
+      transition: background 0.15s, color 0.15s, box-shadow 0.15s;
+    }
+    .mode-btn.is-list-active { background: var(--surface); color: var(--ink); box-shadow: var(--shadow-sm); }
+    .mode-btn.is-red-active { background: var(--red); color: #fff; box-shadow: var(--shadow-sm); }
+
+    .redsheet-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      border-radius: 12px;
+      background: var(--red-soft);
+      border: 1px solid var(--red-border);
+      padding: 8px 12px;
+    }
+    .redsheet-hint { font-size: 11px; font-weight: 600; color: var(--red-dark); }
+    .list-controls-row {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .scope-select {
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--bg-paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 8px 12px;
+      color: var(--ink);
+      outline: none;
+    }
+    .scope-select:focus { border-color: var(--indigo); }
+    .search-wrap { position: relative; flex: 1; }
+    .search-icon {
+      position: absolute;
+      left: 12px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--ink-light);
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      padding: 8px 12px 8px 36px;
+      font-size: 14px;
+      background: var(--bg-paper);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      outline: none;
+    }
+    .search-input:focus { background: var(--surface); border-color: var(--indigo); }
+
+    .list-items {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+    }
+    .word-row {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 10px 12px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .word-row.is-wrong { border-color: #FCA5A5; background: #FFFBFB; }
+    .word-col-left {
+      width: 36%;
+      flex-shrink: 0;
+      min-width: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 3px;
+    }
+    .word-num-tag {
+      display: inline-block;
+      align-self: flex-start;
+      font-size: 11px;
+      font-weight: 700;
+      padding: 2px 6px;
+      border-radius: 5px;
+      background: var(--indigo-soft);
+      color: var(--indigo);
+    }
+    .word-jump-btn {
+      text-align: left;
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.4;
+      word-break: break-word;
+    }
+    .word-jump-btn:hover { color: var(--indigo); }
+    .word-col-right { flex: 1; min-width: 0; }
+    .meaning-plain {
+      font-size: 17px;
+      font-weight: 500;
+      color: var(--ink);
+      line-height: 1.55;
+      padding: 4px;
+    }
+    .meaning-chunk { display: inline-block; margin-right: 8px; }
+    .meaning-circle { color: var(--vermilion); font-weight: 700; font-size: 14px; margin-right: 2px; }
+    .row-actions {
+      display: flex;
+      align-items: center;
+      gap: 2px;
+      flex-shrink: 0;
+    }
+    .row-wrong-btn {
+      width: 32px;
+      height: 32px;
+      border-radius: 10px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 14px;
+      font-weight: 800;
+      background: var(--bg-paper);
+      color: var(--ink-faint);
+      border: 1px solid var(--border);
+      transition: background 0.15s, color 0.15s, border-color 0.15s;
+    }
+    .row-wrong-btn:hover { color: var(--red); border-color: #FCA5A5; }
+    .row-wrong-btn.is-wrong { background: var(--red); color: #fff; border-color: var(--red); }
+    .row-wrong-btn.is-wrong:hover { background: var(--red-dark); }
+    .row-bm-btn {
+      padding: 6px;
+      border-radius: 10px;
+      color: var(--ink-faint);
+      transition: background 0.15s, color 0.15s;
+    }
+    .row-bm-btn:hover { background: rgba(254, 243, 199, 0.7); }
+    .row-bm-btn.is-bm { color: var(--amber); }
+
+    /* Red Sheet Mask */
+    .red-sheet-btn {
+      text-align: left;
+      width: 100%;
+      font-size: 17px;
+      font-weight: 500;
+      line-height: 1.55;
+      padding: 8px 10px;
+      border-radius: 8px;
+      transition: background 0.18s ease, color 0.18s ease;
+    }
+    .red-sheet-btn-word { font-size: 18px; font-weight: 700; padding: 5px 8px; }
+    .red-sheet-mask {
+      background: linear-gradient(135deg, #DC2626 0%, #B91C1C 100%);
+      color: transparent !important;
+      user-select: none;
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.2), 0 1px 2px rgba(185, 28, 28, 0.22);
+    }
+    .red-sheet-mask * { color: transparent !important; }
+    .red-sheet-revealed {
+      background: var(--red-soft);
+      color: var(--vermilion);
+      border: 1px dashed #FCA5A5;
+    }
+
+    /* Multi-Chapter Combine Card */
+    .multi-card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 14px 16px;
+      box-shadow: var(--shadow-sm);
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .multi-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+    }
+    .multi-title {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--ink);
+    }
+    .multi-sub {
+      font-size: 11px;
+      color: var(--ink-muted);
+      margin-top: 2px;
+    }
+    .chapter-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .chapter-chip {
+      padding: 5px 10px;
+      border-radius: 10px;
+      font-size: 12px;
+      font-weight: 700;
+      border: 1px solid var(--border);
+      background: var(--bg-paper);
+      color: var(--ink-muted);
+      transition: background 0.14s, color 0.14s, border-color 0.14s;
+    }
+    .chapter-chip:hover { border-color: var(--indigo); color: var(--indigo); }
+    .chapter-chip.is-selected {
+      background: var(--indigo);
+      border-color: var(--indigo);
+      color: #fff;
+    }
+    .multi-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      padding-top: 2px;
+    }
+    .resume-pill {
+      display: inline-flex;
+      align-items: center;
+      font-size: 10px;
+      font-weight: 700;
+      padding: 2px 7px;
+      border-radius: 999px;
+      background: var(--amber-soft);
+      color: var(--amber-dark);
+    }
+
+    /* Resume Modal */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 60;
+      background: rgba(31, 36, 45, 0.48);
+      backdrop-filter: blur(3px);
+      -webkit-backdrop-filter: blur(3px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+    }
+    .modal-box {
+      width: 100%;
+      max-width: 360px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 22px 20px 18px;
+      box-shadow: 0 20px 45px rgba(0, 0, 0, 0.22);
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      text-align: center;
+    }
+    .modal-title {
+      font-size: 16px;
+      font-weight: 800;
+      color: var(--ink);
+    }
+    .modal-desc {
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.5;
+    }
+    .modal-actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      margin-top: 4px;
+    }
+    .modal-btn {
+      width: 100%;
+      padding: 12px 14px;
+      border-radius: 12px;
+      font-size: 14px;
+      font-weight: 700;
+      transition: background 0.15s;
+    }
+
+    /* Toast */
+    .toast {
+      position: fixed;
+      bottom: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+      z-index: 50;
+      padding: 8px 16px;
+      border-radius: 999px;
+      background: var(--ink);
+      color: #fff;
+      font-size: 12px;
+      font-weight: 500;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.2s;
+      white-space: nowrap;
+    }
+    .toast.is-visible { opacity: 1; }
+
+    .sm-only { display: none; }
+
+    /* Responsive Breakpoints */
+    @media (min-width: 640px) {
+      .sm-only { display: inline; }
+      .header-inner { padding: 12px 16px; }
+      .brand-badge { width: 32px; height: 32px; font-size: 14px; }
+      .brand-title { font-size: 18px; }
+      .nav-tab { padding: 6px 12px; font-size: 14px; }
+      .app-main { padding: 24px 16px 36px; gap: 20px; }
+      .review-grid { grid-template-columns: repeat(2, 1fr); }
+      .chapters-grid { grid-template-columns: repeat(2, 1fr); }
+      .toolbar { padding: 10px 14px; }
+      .range-label { font-size: 14px; }
+      .chip-btn { font-size: 12px; padding: 5px 10px; }
+      .card-inner { min-height: 360px; }
+      .card-face { padding: 24px; }
+      .front-main-word { font-size: 46px; }
+      .front-main-meaning { font-size: 27px; }
+      .card-body-back { max-height: 285px; padding: 16px 8px; }
+      .meaning-item { font-size: 24px; gap: 12px; }
+      .meaning-num { width: 28px; height: 28px; font-size: 15px; }
+      .card-hints { font-size: 12px; }
+      .judge-btn { padding: 14px 12px; font-size: 15px; }
+      .kbd-hints { display: flex; }
+      .complete-actions { flex-direction: row; flex-wrap: wrap; justify-content: center; }
+      .list-controls-row { flex-direction: row; align-items: center; }
+      .word-row { padding: 14px 16px; gap: 12px; }
+      .word-col-left { width: 34%; }
+      .word-jump-btn, .red-sheet-btn-word { font-size: 20px; }
+      .meaning-plain, .red-sheet-btn { font-size: 19px; }
+      .meaning-circle { font-size: 15px; }
+    }
+
+    @media (min-width: 1024px) {
+      .chapters-grid { grid-template-columns: repeat(3, 1fr); }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="app-header">
+    <div class="header-inner">
+      <button id="btn-brand-home" type="button" class="brand-btn">
+        <div class="brand-badge font-serif-jp">古</div>
+        <div class="brand-title truncate">古文単語330</div>
+      </button>
+
+      <nav class="nav-tabs" role="tablist" aria-label="画面切替">
+        <button id="tab-lobby" type="button" role="tab" aria-selected="true" class="nav-tab is-active">ホーム</button>
+        <button id="tab-card" type="button" role="tab" aria-selected="false" class="nav-tab">カード</button>
+        <button id="tab-list" type="button" role="tab" aria-selected="false" class="nav-tab">一覧</button>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main class="app-main">
+
+    <!-- 1. LOBBY (HOME) VIEW -->
+    <section id="view-lobby" class="section-col">
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div class="section-head">
+          <h3 class="section-label">重点復習</h3>
+          <div class="btn-row">
+            <button id="btn-lobby-all-redsheet" type="button" class="btn btn-xs btn-red-soft">赤シート</button>
+            <button id="btn-lobby-all-list" type="button" class="btn btn-xs btn-indigo-soft">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="8" y1="6" x2="21" y2="6"></line>
+                <line x1="8" y1="12" x2="21" y2="12"></line>
+                <line x1="8" y1="18" x2="21" y2="18"></line>
+                <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                <line x1="3" y1="18" x2="3.01" y2="18"></line>
+              </svg>
+              <span>全単語一覧</span>
+            </button>
+          </div>
+        </div>
+
+        <div class="review-grid">
+          <!-- Wrong Words Card -->
+          <div class="review-card review-card-wrong">
+            <div class="review-card-top">
+              <div class="review-icon review-icon-wrong">×</div>
+              <div style="min-width:0;">
+                <div class="review-title-row">
+                  <span>間違えた単語</span>
+                  <span id="lobby-wrong-badge" class="count-wrong tabular-nums">0個</span>
+                </div>
+                <div class="review-sub">全範囲で不正解にした単語をまとめて復習</div>
+              </div>
+            </div>
+            <div class="btn-row">
+              <button id="btn-lobby-wrong-card" type="button" class="btn btn-sm btn-flex btn-red">カードで復習</button>
+              <button id="btn-lobby-wrong-redsheet" type="button" class="btn btn-sm btn-red-tint">赤シート</button>
+              <button id="btn-lobby-wrong-list" type="button" class="btn btn-sm btn-neutral">一覧</button>
+            </div>
+          </div>
+
+          <!-- Bookmarks Card -->
+          <div class="review-card review-card-bm">
+            <div class="review-card-top">
+              <div class="review-icon review-icon-bm">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                  <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </div>
+              <div style="min-width:0;">
+                <div class="review-title-row">
+                  <span>ブックマーク</span>
+                  <span id="lobby-bm-badge" class="count-bm tabular-nums">0個</span>
+                </div>
+                <div class="review-sub">印をつけた重要単語だけを集中的に確認</div>
+              </div>
+            </div>
+            <div class="btn-row">
+              <button id="btn-lobby-bm-card" type="button" class="btn btn-sm btn-flex btn-amber">カードで復習</button>
+              <button id="btn-lobby-bm-redsheet" type="button" class="btn btn-sm btn-red-soft">赤シート</button>
+              <button id="btn-lobby-bm-list" type="button" class="btn btn-sm btn-amber-soft">一覧</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Multi-Chapter & Full 330 Review -->
+      <div class="multi-card">
+        <div class="multi-head">
+          <div>
+            <div class="multi-title">まとめてカード学習（複数章・全330語）</div>
+            <div class="multi-sub">章をタップして複数まとめたり、一気に全330語で総復習できます</div>
+          </div>
+          <button id="btn-lobby-all330-card" type="button" class="btn btn-sm btn-indigo">
+            <span>全330語で総復習</span>
+            <span id="all330-resume-badge" class="resume-pill hidden" style="margin-left:4px;">途中</span>
+          </button>
+        </div>
+
+        <div id="multi-chapter-chips" class="chapter-chips"></div>
+
+        <div class="multi-footer">
+          <div class="btn-row">
+            <button id="btn-multi-select-all" type="button" class="btn btn-xs btn-neutral">全選択</button>
+            <button id="btn-multi-clear" type="button" class="btn btn-xs btn-neutral">解除</button>
+          </div>
+          <button id="btn-multi-start" type="button" class="btn btn-sm btn-emerald" disabled>
+            章を選択してください
+          </button>
+        </div>
+      </div>
+
+      <!-- 14 Chapters Grid -->
+      <div style="display:flex;flex-direction:column;gap:10px;">
+        <div class="section-head">
+          <h3 class="section-label">章から選ぶ（25語ごと・全14章）</h3>
+          <span class="section-meta">全330語収録</span>
+        </div>
+        <div id="lobby-chapters-grid" class="chapters-grid"></div>
+      </div>
+    </section>
+
+    <!-- 2. CARD MODE VIEW -->
+    <section id="view-card" class="card-section hidden">
+      <div>
+        <button id="btn-card-back-lobby" type="button" class="btn btn-xs btn-surface">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="15 18 9 12 15 6"></polyline>
+          </svg>
+          <span>ホームへ戻る</span>
+        </button>
+      </div>
+
+      <!-- Toolbar -->
+      <div class="toolbar">
+        <div class="toolbar-group">
+          <span id="current-range-label" class="range-label">第1章 (1〜25)</span>
+          <button id="btn-bookmark-filter" type="button" class="chip-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+            </svg>
+            <span class="sm-only">ブックマーク</span>
+            <span id="filter-bm-count" class="chip-count">0</span>
+          </button>
+          <button id="btn-wrong-filter" type="button" class="chip-btn">
+            <span>不正解</span>
+            <span id="filter-wrong-count" class="chip-count">0</span>
+          </button>
+        </div>
+
+        <div class="toolbar-group">
+          <button id="btn-shuffle" type="button" title="出題順をシャッフル" class="chip-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 3 21 3 21 8"></polyline>
+              <line x1="4" y1="20" x2="21" y2="3"></line>
+              <polyline points="21 16 21 21 16 21"></polyline>
+              <line x1="15" y1="15" x2="21" y2="21"></line>
+              <line x1="4" y1="4" x2="9" y2="9"></line>
+            </svg>
+            <span id="shuffle-label">番号順</span>
+          </button>
+
+          <button id="btn-reverse" type="button" title="表と裏を入れ替え" class="chip-btn">
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="17 1 21 5 17 9"></polyline>
+              <path d="M3 11V9a4 4 0 0 1 4-4h14"></path>
+              <polyline points="7 23 3 19 7 15"></polyline>
+              <path d="M21 13v2a4 4 0 0 1-4 4H3"></path>
+            </svg>
+            <span id="reverse-label">単語→意味</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Score & Progress Bar -->
+      <div class="progress-wrap">
+        <div class="progress-top">
+          <div class="btn-row">
+            <span class="score-pill score-pill-ok tabular-nums">○ 正解 <span id="stat-correct">0</span></span>
+            <span class="score-pill score-pill-ng tabular-nums">× 不正解 <span id="stat-wrong">0</span></span>
+          </div>
+          <span id="progress-text" class="tabular-nums" style="font-weight:700;color:var(--ink-muted);">1 / 25</span>
+        </div>
+        <div class="progress-track">
+          <div id="progress-bar" class="progress-fill" style="width:4%"></div>
+        </div>
+      </div>
+
+      <!-- Swipeable Card -->
+      <div id="card-area" class="card-stage">
+        <div id="card-swipe-wrap" class="card-swipe-wrap">
+          <div id="swipe-stamp-right" class="swipe-stamp swipe-stamp-right">正解 ○</div>
+          <div id="swipe-stamp-left" class="swipe-stamp swipe-stamp-left">不正解 ×</div>
+
+          <div class="card-scene">
+            <div id="flashcard" class="card-inner" role="button" tabindex="0" aria-label="カードをめくる">
+              <!-- Front Face -->
+              <div class="card-face card-face-front">
+                <div class="card-top">
+                  <div class="card-tags">
+                    <span id="front-num" class="num-badge-front tabular-nums">No. 001</span>
+                    <span id="front-side-tag" class="side-tag">古文単語</span>
+                    <span id="front-status-badge" class="status-badge hidden"></span>
+                  </div>
+                  <button id="front-bm-btn" type="button" aria-label="ブックマーク切替" class="bm-toggle-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="card-body-front">
+                  <div id="front-main" class="front-main-word font-serif-jp">おどろく</div>
+                </div>
+
+                <div class="card-hints">
+                  <span>← <span class="sm-only">左スライドで</span>不正解</span>
+                  <span class="card-hints-center">タップでめくる</span>
+                  <span><span class="sm-only">右スライドで</span>正解 →</span>
+                </div>
+              </div>
+
+              <!-- Back Face -->
+              <div class="card-face card-face-back">
+                <div class="card-top">
+                  <div class="card-tags">
+                    <span id="back-num" class="num-badge-back tabular-nums">No. 001</span>
+                    <span id="back-side-tag" class="side-tag">意味</span>
+                    <span id="back-status-badge" class="status-badge hidden"></span>
+                  </div>
+                  <button id="back-bm-btn" type="button" aria-label="ブックマーク切替" class="bm-toggle-btn">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                    </svg>
+                  </button>
+                </div>
+
+                <div class="card-body-back">
+                  <div id="back-word-ref" class="back-word-ref">おどろく</div>
+                  <ol id="back-meanings" class="meanings-list"></ol>
+                </div>
+
+                <div class="card-hints">
+                  <span>← <span class="sm-only">左スライドで</span>不正解</span>
+                  <span class="card-hints-center">タップで表面へ</span>
+                  <span><span class="sm-only">右スライドで</span>正解 →</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Complete Summary Card -->
+      <div id="complete-state" class="state-card hidden">
+        <div class="state-icon">
+          <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="20 6 9 17 4 12"></polyline>
+          </svg>
+        </div>
+        <div id="complete-chapter-tag" class="complete-chapter-tag">第1章（1〜25）</div>
+        <h2 id="complete-title" class="state-title">チェックが完了しました</h2>
+
+        <div class="complete-scores">
+          <div class="score-box score-box-ok">
+            <div class="score-box-label">正解 ○</div>
+            <div id="complete-correct" class="score-box-num tabular-nums">0</div>
+          </div>
+          <div class="score-box score-box-ng">
+            <div class="score-box-label">不正解 ×</div>
+            <div id="complete-wrong" class="score-box-num tabular-nums">0</div>
+          </div>
+        </div>
+
+        <div class="complete-actions">
+          <button id="btn-retry-wrong" type="button" class="btn btn-sm btn-red">間違えた単語をすぐ復習する</button>
+          <button id="btn-next-chapter" type="button" class="btn btn-sm btn-emerald hidden">次の章へ進む</button>
+          <button id="btn-retry-all" type="button" class="btn btn-sm btn-indigo">最初からもう一度</button>
+          <button id="btn-complete-home" type="button" class="btn btn-sm btn-muted">ホームへ戻る</button>
+        </div>
+
+        <div id="complete-wrong-section" class="complete-wrong-section hidden">
+          <div class="complete-wrong-heading">今回間違えた単語一覧</div>
+          <div id="complete-wrong-list" class="complete-wrong-list"></div>
+        </div>
+      </div>
+
+      <!-- Empty State -->
+      <div id="empty-state" class="state-card state-card-dashed hidden">
+        <div class="state-icon state-icon-muted">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </div>
+        <p id="empty-title" class="state-title" style="font-size:14px;">表示する単語がありません</p>
+        <p id="empty-desc" class="state-desc">別の章を選ぶか、絞り込みを解除してください。</p>
+        <div class="btn-row" style="justify-content:center;margin-top:16px;">
+          <button id="btn-empty-reset" type="button" class="btn btn-sm btn-indigo">第1章（1〜25）を見る</button>
+          <button id="btn-empty-home" type="button" class="btn btn-sm btn-muted">ホームへ戻る</button>
+        </div>
+      </div>
+
+      <!-- Judge Controls -->
+      <div id="card-controls" style="display:flex;flex-direction:column;gap:8px;">
+        <div class="judge-grid">
+          <button id="btn-wrong" type="button" class="judge-btn judge-wrong"><span>×</span><span>不正解</span></button>
+          <button id="btn-flip" type="button" class="judge-btn judge-flip"><span>めくる</span></button>
+          <button id="btn-correct" type="button" class="judge-btn judge-correct"><span>○</span><span>正解</span></button>
+        </div>
+
+        <div class="sub-nav-row">
+          <button id="btn-prev" type="button" class="sub-nav-btn">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="15 18 9 12 15 6"></polyline>
+            </svg>
+            <span>前のカードへ戻る</span>
+          </button>
+
+          <button id="btn-reset-status" type="button" class="sub-nav-btn sub-nav-reset">判定リセット</button>
+
+          <button id="btn-next" type="button" class="sub-nav-btn">
+            <span>スキップ</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="9 18 15 12 9 6"></polyline>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Keyboard Hints -->
+      <div class="kbd-hints">
+        <span><kbd>←</kbd> 不正解</span>
+        <span><kbd>→</kbd> 正解</span>
+        <span><kbd>Space</kbd> めくる</span>
+        <span><kbd>B</kbd> ブックマーク</span>
+        <span><kbd>Z</kbd> 戻る</span>
+      </div>
+    </section>
+
+    <!-- 3. WORD LIST & RED SHEET VIEW -->
+    <section id="view-list" class="list-section hidden">
+      <div class="list-header-box">
+        <div class="list-header-top">
+          <div class="list-title-wrap">
+            <h2 class="list-title">単語一覧</h2>
+            <span id="list-count-badge" class="list-count-badge tabular-nums">330語</span>
+          </div>
+
+          <div class="mode-switch" role="group" aria-label="一覧と赤シートの切替">
+            <button id="btn-mode-list" type="button" class="mode-btn is-list-active">一覧</button>
+            <button id="btn-mode-redsheet" type="button" class="mode-btn">赤シート</button>
+          </div>
+        </div>
+
+        <div id="redsheet-bar" class="redsheet-bar hidden">
+          <div class="redsheet-hint">赤い部分をタップで表示・右の「×」で間違えた単語にマーク</div>
+          <div class="btn-row">
+            <button id="btn-redsheet-target" type="button" class="btn btn-xs btn-surface" style="border-color:#FCA5A5;color:#B91C1C;font-size:11px;padding:4px 10px;">隠す対象：意味</button>
+            <button id="btn-toggle-all-meanings" type="button" class="btn btn-xs btn-red" style="font-size:11px;padding:4px 10px;">すべてめくる</button>
+          </div>
+        </div>
+
+        <div class="list-controls-row">
+          <select id="list-scope-select" aria-label="表示する章を選択" class="scope-select"></select>
+          <div class="search-wrap">
+            <svg class="search-icon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input id="list-search" type="search" placeholder="番号・単語・意味で検索..." class="search-input">
+          </div>
+        </div>
+      </div>
+
+      <div id="list-container" class="list-items"></div>
+    </section>
+
+  </main>
+
+  <!-- Resume or Restart Modal -->
+  <div id="resume-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="resume-modal-title">
+    <div class="modal-box">
+      <div id="resume-modal-title" class="modal-title">前回の続きがあります</div>
+      <div id="resume-modal-desc" class="modal-desc">途中から再開しますか？最初からやり直しますか？</div>
+      <div class="modal-actions">
+        <button id="btn-resume-continue" type="button" class="modal-btn btn-indigo">途中から再開</button>
+        <button id="btn-resume-restart" type="button" class="modal-btn btn-neutral">最初からやり直す</button>
+        <button id="btn-resume-cancel" type="button" class="modal-btn" style="color:var(--ink-light);padding:8px;">キャンセル</button>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast"></div>
+
+  <script>
+    // 古文単語330 全330語データ（No.1〜No.330）
+    const WORDS = [
+      {"id": 1, "word": "おどろく", "meanings": ["（はっと）気づく", "（ふと）目を覚ます"]},
+      {"id": 2, "word": "ののしる", "meanings": ["大騒ぎする・大声で騒ぐ", "評判になる・うわさになる"]},
+      {"id": 3, "word": "ねんず", "meanings": ["（心の中で）祈る", "がまんする"]},
+      {"id": 4, "word": "おぼゆ", "meanings": ["（自然に）思われる", "似る・似ている", "思い出す", "（人から）思われる"]},
+      {"id": 5, "word": "しのぶ", "meanings": ["［耐え忍ぶ］がまんする・恋心を包み隠す", "［人目を忍ぶ］人目を避ける"]},
+      {"id": 6, "word": "ながむ", "meanings": ["もの思いに沈む・（もの思いに沈んで）ぼんやり見る"]},
+      {"id": 7, "word": "みゆ", "meanings": ["［自発の意から］（自然と）見える・思われる", "姿を見せる・現れる", "［受け身の意から］（人から）見られる・見せる・結婚する"]},
+      {"id": 8, "word": "あふ", "meanings": ["結婚する・男女が契る"]},
+      {"id": 9, "word": "ゐる", "meanings": ["座る・動かずにいる", "［他の動詞の連用形や助詞「て」に付いて］〜ている"]},
+      {"id": 10, "word": "ありく", "meanings": ["動き回る・出歩く・外出する", "［動詞の連用形に付いて］（〜して）まわる・（〜し）続ける"]},
+      {"id": 11, "word": "あく", "meanings": ["満足する", "（「飽かず」の形で）満ち足りない・いやにならない"]},
+      {"id": 12, "word": "うつくし", "meanings": ["かわいらしい", "立派だ"]},
+      {"id": 13, "word": "かなし", "meanings": ["［愛し］いとしい・かわいい"]},
+      {"id": 14, "word": "いみじ", "meanings": ["［連用形「いみじく」「いみじう」の形で］とても・たいそう", "［好ましい場合］とてもすばらしい・とてもうれしい", "［好ましくない場合］とても悲しい・ひどい・大変だ"]},
+      {"id": 15, "word": "をかし", "meanings": ["趣がある・おもしろい", "美しい・かわいい", "滑稽だ"]},
+      {"id": 16, "word": "よし", "meanings": ["よい・すぐれている", "（「よき人」の形で）身分が高く教養がある"]},
+      {"id": 17, "word": "あやし", "meanings": ["［奇し・怪し］不思議だ・変だ", "［奇し・怪し］けしからん・よくない", "［賤し］身分が低い・卑しい", "［賤し］粗末だ・みすぼらしい"]},
+      {"id": 18, "word": "おとなし", "meanings": ["大人らしい・大人びている", "年配だ・（年長で）主だっている", "（年配で）思慮分別がある"]},
+      {"id": 19, "word": "ゆかし", "meanings": ["見たい・聞きたい・知りたい"]},
+      {"id": 20, "word": "おぼつかなし", "meanings": ["ぼんやりしている・はっきりしない", "気がかりだ・不安だ", "待ち遠しい・もどかしい"]},
+      {"id": 21, "word": "ありがたし", "meanings": ["めったにない", "（めったにないほど）立派だ・すぐれている"]},
+      {"id": 22, "word": "めでたし", "meanings": ["すばらしい・立派だ"]},
+      {"id": 23, "word": "くちをし", "meanings": ["残念だ・期待はずれだ"]},
+      {"id": 24, "word": "うし", "meanings": ["つらい・いやだ"]},
+      {"id": 25, "word": "わびし", "meanings": ["つらい・困ったことだ", "興ざめだ・もの足りない"]},
+      {"id": 26, "word": "あはれなり", "meanings": ["心底しみじみと感じられる"]},
+      {"id": 27, "word": "おろかなり", "meanings": ["おろそかだ・いい加減だ", "［「言ふも」「言へば」に続けて］（〜という）言葉では言い尽くせない"]},
+      {"id": 28, "word": "ねんごろなり", "meanings": ["熱心だ・丁寧だ", "親しい・親密だ"]},
+      {"id": 29, "word": "つれづれなり", "meanings": ["（することもなく）退屈だ・所在ない・手持ちぶさただ", "（一人もの思いに沈み）しんみりともの寂しい"]},
+      {"id": 30, "word": "いたづらなり", "meanings": ["むだだ・役に立たない", "手持ちぶさたで暇だ"]},
+      {"id": 31, "word": "としごろ", "meanings": ["長年・数年（の間）"]},
+      {"id": 32, "word": "かたち", "meanings": ["容貌・人の姿"]},
+      {"id": 33, "word": "かげ", "meanings": ["光", "姿・形"]},
+      {"id": 34, "word": "ほい", "meanings": ["かねてからの願い・本来の目的・宿願"]},
+      {"id": 35, "word": "ものがたり", "meanings": ["話・雑談・世間話", "物語"]},
+      {"id": 36, "word": "ふみ", "meanings": ["手紙", "漢詩・漢籍・学問"]},
+      {"id": 37, "word": "ほど", "meanings": ["［時間の場合］時・時分・間", "［空間の場合］あたり・距離（道のり）・長さ・広さ", "［人間の場合］身分・身のほど（分際）・年齢・間柄", "［広く一般に］様子・程度・ほど"]},
+      {"id": 38, "word": "なさけ", "meanings": ["思いやり・人情", "男女間の情愛・恋情", "情趣を解する心・風流心"]},
+      {"id": 39, "word": "ちぎり", "meanings": ["約束", "前世からの因縁・宿縁", "男女の仲・逢瀬"]},
+      {"id": 40, "word": "けしき", "meanings": ["様子・そぶり", "機嫌", "思い・意向"]},
+      {"id": 41, "word": "いと", "meanings": ["とても・たいそう・実に", "（下に打消を伴って）たいして（〜ない）・それほど（〜ない）"]},
+      {"id": 42, "word": "あまた", "meanings": ["たくさん・数多く"]},
+      {"id": 43, "word": "げに", "meanings": ["なるほど・本当に"]},
+      {"id": 44, "word": "なほ", "meanings": ["やはり"]},
+      {"id": 45, "word": "やがて", "meanings": ["そのまま", "すぐに"]},
+      {"id": 46, "word": "やうやう", "meanings": ["だんだん・しだいに"]},
+      {"id": 47, "word": "え〜打消", "meanings": ["〜できない"]},
+      {"id": 48, "word": "な〜そ", "meanings": ["〜（する）な・〜（し）てくれるな"]},
+      {"id": 49, "word": "さらに〜打消", "meanings": ["まったく〜ない・決して〜ない"]},
+      {"id": 50, "word": "いかで・いかでか", "meanings": ["［疑問］どうして（〜か）", "［反語］どうして（〜か、いや、〜ない）", "［願望］どうにかして（〜たい・〜てほしい・〜よう）"]},
+      {"id": 51, "word": "にほふ", "meanings": ["美しく照り映える・美しく輝く"]},
+      {"id": 52, "word": "うつろふ", "meanings": ["色が変わる・（色が変わり）紅葉する・（葉や花が）散る", "（心が）移る・心変わりする"]},
+      {"id": 53, "word": "いぬ", "meanings": ["行く・去る", "（時が）過ぎ去る"]},
+      {"id": 54, "word": "あそぶ", "meanings": ["管弦を楽しむ"]},
+      {"id": 55, "word": "めづ", "meanings": ["感嘆する・ほめる・たたえる", "愛する・かわいがる・好む"]},
+      {"id": 56, "word": "ならふ", "meanings": ["慣れる・習慣となる", "親しむ・なじむ"]},
+      {"id": 57, "word": "かしづく", "meanings": ["大切に養育する", "大切に世話をする"]},
+      {"id": 58, "word": "たのむ", "meanings": ["（四段活用）あてにする・期待する", "（下二段活用）あてにさせる・期待させる"]},
+      {"id": 59, "word": "まもる", "meanings": ["見つめる・見守る"]},
+      {"id": 60, "word": "きこゆ", "meanings": ["聞こえる・（自然に）耳に入る", "世間に知られる・うわさされる・評判になる", "理解できる・意味がわかる"]},
+      {"id": 61, "word": "おこす", "meanings": ["よこす・送ってくる"]},
+      {"id": 62, "word": "まうく", "meanings": ["準備する・用意する"]},
+      {"id": 63, "word": "いらふ", "meanings": ["答える・返事する"]},
+      {"id": 64, "word": "わたる", "meanings": ["行く・来る・通る", "ずっと（〜する）・一面に（〜する）", "（「わたらせたまふ」の形で）いらっしゃる"]},
+      {"id": 65, "word": "ぐす", "meanings": ["（引き）連れる・つき従える", "つき従う・連れ立つ", "添える・備える・備わる"]},
+      {"id": 66, "word": "とぶらふ", "meanings": ["訪れる・訪ねる", "見舞う・安否を尋ねる", "弔問する・供養する"]},
+      {"id": 67, "word": "ものす", "meanings": ["いる・ある", "行く・来る", "何かをする", "（「〜ものしたまふ」の形で）〜（て）いらっしゃる"]},
+      {"id": 68, "word": "わななく", "meanings": ["ふるえる"]},
+      {"id": 69, "word": "わづらふ", "meanings": ["思い悩む・病気になる", "苦労する・難儀する", "［補助動詞として］〜するのに困る・〜しかねる"]},
+      {"id": 70, "word": "まどふ", "meanings": ["心が乱れる・途方に暮れる・あわてる", "［動詞の連用形に付いて］ひどく（〜する）"]},
+      {"id": 71, "word": "かづく", "meanings": ["（四段活用）（ほうびを）いただく・かぶる", "（下二段活用）（ほうびを）与える・かぶせる"]},
+      {"id": 72, "word": "うす", "meanings": ["消える・なくなる", "亡くなる・死ぬ"]},
+      {"id": 73, "word": "おこなふ", "meanings": ["仏道の修行をする・勤行する"]},
+      {"id": 74, "word": "おもしろし", "meanings": ["（景色などが）すばらしい・趣がある", "興趣がある・興味深い"]},
+      {"id": 75, "word": "あらまほし", "meanings": ["理想的だ・好ましい"]},
+      {"id": 76, "word": "やむごとなし", "meanings": ["高貴だ・尊い・大切だ", "この上ない・並々でない"]},
+      {"id": 77, "word": "ゆゆし", "meanings": ["不吉だ・不吉なほど美しい・恐ろしい", "すばらしい・立派だ", "はなはだしい・重大だ・大変だ"]},
+      {"id": 78, "word": "かしこし", "meanings": ["［畏し・恐し］おそれ多い・もったいない", "［賢し］素晴らしい・立派だ・好都合だ", "（連用形「かしこく」の形で）非常に"]},
+      {"id": 79, "word": "うるはし", "meanings": ["端正だ・きちんとしている・立派だ", "親しい"]},
+      {"id": 80, "word": "はかなし", "meanings": ["頼りない・あっけない・むなしい", "ちょっとした・とるに足りない"]},
+      {"id": 81, "word": "はかばかし", "meanings": ["しっかりしている・頼もしい", "はっきりしている・際だっている"]},
+      {"id": 82, "word": "やさし", "meanings": ["優雅だ・上品だ・風流だ", "けなげだ・殊勝だ・感心だ"]},
+      {"id": 83, "word": "いはけなし", "meanings": ["幼い・あどけない"]},
+      {"id": 84, "word": "かたはらいたし", "meanings": ["見苦しい・苦々しい", "気の毒だ・心苦しい", "恥ずかしい・きまりが悪い", "ばかばかしい・笑止千万だ"]},
+      {"id": 85, "word": "こころもとなし", "meanings": ["待ち遠しい・じれったい", "不安だ・心配だ", "はっきりしない・ぼんやりしている"]},
+      {"id": 86, "word": "いとほし", "meanings": ["かわいそうだ・気の毒だ", "かわいい・いとしい"]},
+      {"id": 87, "word": "あさまし", "meanings": ["驚きあきれるほどだ", "あきれるほどひどい", "情けない・嘆かわしい"]},
+      {"id": 88, "word": "いたし", "meanings": ["（連用形「いたく」「いたう」の形で）たいそう・とても", "（打消を伴って）それほど（〜ない）", "すばらしい"]},
+      {"id": 89, "word": "つれなし", "meanings": ["平然としている・そ知らぬふりをしている", "冷淡だ・薄情だ", "何の変化もない・もとのままだ"]},
+      {"id": 90, "word": "あいなし", "meanings": ["筋違いだ・具合が悪い", "つまらない・おもしろくない", "（連用形「あいなく」「あいなう」の形で）むやみに・わけもなく"]},
+      {"id": 91, "word": "あぢきなし", "meanings": ["どうにもならない・無益だ", "つまらない・苦々しい"]},
+      {"id": 92, "word": "さがなし", "meanings": ["性質がよくない・意地が悪い", "いたずらだ"]},
+      {"id": 93, "word": "すさまじ", "meanings": ["興ざめだ", "殺風景だ・荒涼としている"]},
+      {"id": 94, "word": "いふかいなし", "meanings": ["どうしようもない・言ってもしかたがない", "取るに足りない・たわいない", "ひどい・ふがいない"]},
+      {"id": 95, "word": "よしなし", "meanings": ["関係がない・いわれがない・理由がない", "方法がない・しかたがない", "つまらない・かいがない"]},
+      {"id": 96, "word": "びんなし", "meanings": ["都合が悪い・不都合だ", "困ったことだ・感心しない"]},
+      {"id": 97, "word": "さうざうし", "meanings": ["物足りない・心寂しい"]},
+      {"id": 98, "word": "むつかし", "meanings": ["うっとうしい・不快だ", "わずらわしい・面倒だ", "むさくるしい・見苦しい"]},
+      {"id": 99, "word": "あてなり", "meanings": ["身分が高い・高貴だ", "上品だ・優美だ"]},
+      {"id": 100, "word": "きよらなり", "meanings": ["美しい・華麗だ"]},
+      {"id": 101, "word": "さらなり", "meanings": ["［「言へば」「言ふも」に続けて］（いまさら）言うまでもない・もちろんだ", "［「言へば」「言ふも」を省略して］（いまさら）言うまでもない・もちろんだ"]},
+      {"id": 102, "word": "あらはなり", "meanings": ["まる見えだ", "明らかだ"]},
+      {"id": 103, "word": "あからさまなり", "meanings": ["ちょっとの間だ・ちょっと"]},
+      {"id": 104, "word": "かたくななり", "meanings": ["情趣を解さない・教養がない", "見苦しい・みっともない"]},
+      {"id": 105, "word": "あだなり", "meanings": ["はかない・むなしい", "不誠実だ・浮気だ"]},
+      {"id": 106, "word": "すずろなり", "meanings": ["あてもない・わけもない", "思いがけない・無関係だ・つまらない", "（「すずろに」の形で）むやみだ"]},
+      {"id": 107, "word": "むげなり", "meanings": ["まったくひどい・最低だ", "（「むげに」の形で）むやみに・（下に打消を伴い）まったく（〜ない）"]},
+      {"id": 108, "word": "おおやけ", "meanings": ["朝廷", "天皇"]},
+      {"id": 109, "word": "きは", "meanings": ["身分・分際", "程度"]},
+      {"id": 110, "word": "しるし", "meanings": ["ご利益・霊験", "効果・効き目", "前兆・兆候"]},
+      {"id": 111, "word": "ことわり", "meanings": ["道理"]},
+      {"id": 112, "word": "ためし", "meanings": ["例・先例・手本", "語り草・話の種"]},
+      {"id": 113, "word": "わざ", "meanings": ["仏事・法事", "こと・行い"]},
+      {"id": 114, "word": "おぼえ", "meanings": ["評判・人望", "寵愛（を受けること）"]},
+      {"id": 115, "word": "ここち", "meanings": ["気持ち・感じ", "病気・体調"]},
+      {"id": 116, "word": "うつつ", "meanings": ["現実", "正気"]},
+      {"id": 117, "word": "つとめて", "meanings": ["早朝", "翌朝"]},
+      {"id": 118, "word": "つごもり", "meanings": ["月末・月の下旬"]},
+      {"id": 119, "word": "ついで", "meanings": ["順序・順番", "機会・折"]},
+      {"id": 120, "word": "たより", "meanings": ["頼れるもの・よりどころ", "縁故・つて", "便宜・手段", "機会・ついで"]},
+      {"id": 121, "word": "こころざし", "meanings": ["愛情・誠意", "贈り物・謝礼"]},
+      {"id": 122, "word": "よし", "meanings": ["縁・由緒・わけ", "方法・手段", "風情・趣", "事情・旨・こと", "そぶり・ようす"]},
+      {"id": 123, "word": "よろづ", "meanings": ["さまざまなこと・あらゆること", "すべて・万事につけて"]},
+      {"id": 124, "word": "て", "meanings": ["筆跡・書・文字", "演奏法・曲"]},
+      {"id": 125, "word": "ざえ", "meanings": ["学問・学識・才能"]},
+      {"id": 126, "word": "おのづから", "meanings": ["自然に・ひとりでに", "偶然に・たまたま", "万一・ひょっとすると"]},
+      {"id": 127, "word": "すなはち", "meanings": ["すぐに・そのまま"]},
+      {"id": 128, "word": "とく", "meanings": ["早く・すぐに", "すでに・とっくに"]},
+      {"id": 129, "word": "いつしか", "meanings": ["早く（〜したい・〜してほしい）", "早くも"]},
+      {"id": 130, "word": "なべて", "meanings": ["総じて・おしなべて", "普通・並"]},
+      {"id": 131, "word": "いとど", "meanings": ["いっそう・ますます"]},
+      {"id": 132, "word": "かく", "meanings": ["このように"]},
+      {"id": 133, "word": "とかく", "meanings": ["あれこれと・何やかやと"]},
+      {"id": 134, "word": "しか", "meanings": ["そう・そのように"]},
+      {"id": 135, "word": "さ", "meanings": ["そう・そのように"]},
+      {"id": 136, "word": "さばかり", "meanings": ["その程度・それほど", "非常に・たいそう"]},
+      {"id": 137, "word": "さながら", "meanings": ["そのまま・もとのまま", "全部・すべて"]},
+      {"id": 138, "word": "つゆ〜打消", "meanings": ["少しも〜ない・まったく〜ない"]},
+      {"id": 139, "word": "よも〜じ", "meanings": ["まさか〜ないだろう・よもや〜まい"]},
+      {"id": 140, "word": "なかなか", "meanings": ["かえって・むしろ"]},
+      {"id": 141, "word": "さすがに", "meanings": ["そうはいってもやはり"]},
+      {"id": 142, "word": "かつ", "meanings": ["一方では", "すぐに・次から次へと"]},
+      {"id": 143, "word": "など・などか", "meanings": ["どうして（〜か）", "どうして（〜か、いや、〜ない）"]},
+      {"id": 144, "word": "なでふ・なんでふ", "meanings": ["どうして（〜か）", "どうして（〜か、いや、〜ない）"]},
+      {"id": 145, "word": "ありし・ありつる", "meanings": ["（「ありし」の形で）かつての・以前の", "（「ありつる」の形で）さっきの・先ほどの"]},
+      {"id": 146, "word": "れいの", "meanings": ["（用言を修飾して）いつものように", "（体言を修飾して）いつもの"]},
+      {"id": 147, "word": "おとにきく", "meanings": ["うわさに聞く・人づてに聞く", "評判が高い・有名だ"]},
+      {"id": 148, "word": "いかがせむ・いかがはせむ", "meanings": ["どうしようか", "どうしようもない"]},
+      {"id": 149, "word": "さるべき", "meanings": ["適当な・ふさわしい", "そうなるはずの・そうなる運命の", "立派な・それ相応の"]},
+      {"id": 150, "word": "いざたまへ", "meanings": ["さあ、（一緒に）いらっしゃい・さあ、どうぞ"]},
+      {"id": 151, "word": "のたまふ・のたまはす", "meanings": ["おっしゃる"]},
+      {"id": 152, "word": "おほす", "meanings": ["おっしゃる"]},
+      {"id": 153, "word": "きこしめす", "meanings": ["お聞きになる", "召し上がる"]},
+      {"id": 154, "word": "ごらんず", "meanings": ["ご覧になる"]},
+      {"id": 155, "word": "まうす", "meanings": ["申し上げる", "（お）〜申し上げる・お〜する"]},
+      {"id": 156, "word": "きこゆ・きこえさす", "meanings": ["申しあげる・差し上げる", "（お）〜申し上げる・お〜する"]},
+      {"id": 157, "word": "おはす・おはします", "meanings": ["いらっしゃる", "いらっしゃる", "〜ていらっしゃる"]},
+      {"id": 158, "word": "おぼす・おぼしめす", "meanings": ["お思いになる"]},
+      {"id": 159, "word": "たまふ［ハ行四段］", "meanings": ["お与えになる・くださる", "お〜になる・〜なさる・〜てくださる"]},
+      {"id": 160, "word": "たまふ［ハ行下二段］", "meanings": ["〜ております・〜させていただく"]},
+      {"id": 161, "word": "たまはす", "meanings": ["お与えになる"]},
+      {"id": 162, "word": "たまはる", "meanings": ["いただく・頂戴する"]},
+      {"id": 163, "word": "うけたまはる", "meanings": ["お受けする・承諾し申し上げる", "お聞きする"]},
+      {"id": 164, "word": "たてまつる", "meanings": ["差し上げる", "（お）〜申し上げる・お〜する", "お召しになる・お乗りになる・召し上がる"]},
+      {"id": 165, "word": "はべり", "meanings": ["お仕えする・伺候する", "あります・おります・ございます", "〜（ござい）ます・〜です"]},
+      {"id": 166, "word": "さぶらふ", "meanings": ["お仕えする・伺候する", "あります・おります・ございます", "〜（ござい）ます・〜です"]},
+      {"id": 167, "word": "めす", "meanings": ["お呼び寄せになる・お取り寄せになる", "召し上がる", "お召しになる", "お乗りになる"]},
+      {"id": 168, "word": "まうづ", "meanings": ["参上する・うかがう", "参詣する・お参りする"]},
+      {"id": 169, "word": "まゐる", "meanings": ["参上する", "差し上げる", "し申し上げる・して差し上げる", "召し上がる"]},
+      {"id": 170, "word": "まゐらす", "meanings": ["差し上げる", "（お）〜申し上げる・お〜する"]},
+      {"id": 171, "word": "まかる", "meanings": ["退出する・おいとまする", "参ります・出かけます", "〜申す・〜ます"]},
+      {"id": 172, "word": "まかづ", "meanings": ["退出する・おいとまする", "出かけます・参ります"]},
+      {"id": 173, "word": "つかはす", "meanings": ["おやりになる・おつかわしになる", "お与えになる・お贈りになる", "贈る・行かせる・やる"]},
+      {"id": 174, "word": "あそばす", "meanings": ["演奏をなさる・お詠みになる", "〜（を）なさる"]},
+      {"id": 175, "word": "つかうまつる", "meanings": ["お仕え申し上げる", "し申し上げる・いたす", "（お）〜申し上げる・お〜する"]},
+      {"id": 176, "word": "おほとのごもる", "meanings": ["おやすみになる"]},
+      {"id": 177, "word": "しろしめす", "meanings": ["ご存じである・知っていらっしゃる", "お治めになる・領有なさる"]},
+      {"id": 178, "word": "行幸（ぎょうこう）・行啓（ぎょうけい）・御幸（ごこう）", "meanings": ["［行幸］天皇のお出かけ", "［行啓］皇后・皇太子などのお出かけ", "［御幸］上皇・法皇・女院のお出かけ"]},
+      {"id": 179, "word": "そうす", "meanings": ["（天皇・上皇に）申し上げる・奏上する"]},
+      {"id": 180, "word": "けいす", "meanings": ["（皇后・皇太子に）申し上げる"]},
+      {"id": 181, "word": "しる", "meanings": ["領有する・（国を）治める"]},
+      {"id": 182, "word": "あくがる", "meanings": ["さまよい出る", "（魂が）宙にさまよう", "（心が）うわの空になる"]},
+      {"id": 183, "word": "やすらふ", "meanings": ["立ち止まる・とどまる", "ためらう・躊躇する"]},
+      {"id": 184, "word": "うちいづ", "meanings": ["口に出して言う"]},
+      {"id": 185, "word": "やつす", "meanings": ["地味な格好にする・目立たない様子をする"]},
+      {"id": 186, "word": "おとなふ", "meanings": ["音を立てる・声を立てる", "手紙を出す・訪れる"]},
+      {"id": 187, "word": "そばむ", "meanings": ["横を向く"]},
+      {"id": 188, "word": "かたらふ", "meanings": ["交際する・親しくする"]},
+      {"id": 189, "word": "すむ", "meanings": ["（男が女のもとに）通う"]},
+      {"id": 190, "word": "さはる", "meanings": ["妨げられる・差し支える"]},
+      {"id": 191, "word": "あるじす", "meanings": ["客にごちそうする・客をもてなす"]},
+      {"id": 192, "word": "もてなす", "meanings": ["振る舞う", "取り扱う・取り計らう", "もてはやす・大切に扱う"]},
+      {"id": 193, "word": "きようず", "meanings": ["おもしろがる"]},
+      {"id": 194, "word": "およすぐ", "meanings": ["成長する・大人になる", "大人びる・ませる"]},
+      {"id": 195, "word": "ときめく", "meanings": ["寵愛を受ける・時流に乗って栄える"]},
+      {"id": 196, "word": "さる", "meanings": ["避ける・のがれる", "断る・辞退する"]},
+      {"id": 197, "word": "こうず", "meanings": ["疲れる・疲労する"]},
+      {"id": 198, "word": "かきくらす", "meanings": ["悲しみが心を暗くする・涙が目の前を暗くする"]},
+      {"id": 199, "word": "うれふ", "meanings": ["訴える・悲しみ嘆く"]},
+      {"id": 200, "word": "かこつ", "meanings": ["不平を言う・文句を言う"]},
+      {"id": 201, "word": "いたはる", "meanings": ["病気になる・疲労する", "骨を折る・苦労する", "世話をする"]},
+      {"id": 202, "word": "ためらふ", "meanings": ["静養する・病勢を抑える", "気を静める・感情を抑える"]},
+      {"id": 203, "word": "おこたる", "meanings": ["病気がよくなる・病気が快方に向かう"]},
+      {"id": 204, "word": "なやむ", "meanings": ["病気で苦しむ・気分がすぐれなくなる"]},
+      {"id": 205, "word": "おくる", "meanings": ["先立たれる・先に死なれる"]},
+      {"id": 206, "word": "したたむ", "meanings": ["処理する・整理する", "用意する・準備する", "取り締まる・治める"]},
+      {"id": 207, "word": "あたらし", "meanings": ["もったいない・惜しい"]},
+      {"id": 208, "word": "かたじけなし", "meanings": ["おそれ多い・もったいない", "ありがたい・もったいない"]},
+      {"id": 209, "word": "をこがまし", "meanings": ["愚かしい・みっともない"]},
+      {"id": 210, "word": "こころにくし", "meanings": ["奥ゆかしい"]},
+      {"id": 211, "word": "さかし", "meanings": ["かしこい・賢明だ", "気が利いている・才気がある", "気がしっかりしている・気丈だ", "こざかしい"]},
+      {"id": 212, "word": "すきずきし", "meanings": ["好色めいている・色好みだ", "風流だ・物好きだ"]},
+      {"id": 213, "word": "なまめかし", "meanings": ["優美だ・みずみずしい"]},
+      {"id": 214, "word": "いまめかし", "meanings": ["現代風だ・当世風だ", "華やかだ・目新しい"]},
+      {"id": 215, "word": "しどけなし", "meanings": ["無造作だ・気楽な感じだ", "乱れている・だらしない"]},
+      {"id": 216, "word": "つきづきし", "meanings": ["似つかわしい・ふさわしい"]},
+      {"id": 217, "word": "なつかし", "meanings": ["好ましい・感じがよい"]},
+      {"id": 218, "word": "めやすし", "meanings": ["見苦しくない・感じよい"]},
+      {"id": 219, "word": "こころやすし", "meanings": ["安心だ", "気楽だ・気安い"]},
+      {"id": 220, "word": "うしろめたし", "meanings": ["心配だ・気がかりだ"]},
+      {"id": 221, "word": "こころぐるし", "meanings": ["つらい・心配だ", "気の毒だ・見ていてつらい"]},
+      {"id": 222, "word": "まばゆし", "meanings": ["見ていられない・目をそむけたいほどだ", "恥ずかしい・照れくさい"]},
+      {"id": 223, "word": "はづかし", "meanings": ["（こちらが気後れするほど）立派だ・すぐれている"]},
+      {"id": 224, "word": "つたなし", "meanings": ["下手だ・拙劣だ", "劣っている・凡庸だ", "下品だ・見苦しい", "不運だ・運が悪い"]},
+      {"id": 225, "word": "こちたし", "meanings": ["仰々しい・はなはだしい"]},
+      {"id": 226, "word": "さうなし", "meanings": ["ためらわない・無造作だ"]},
+      {"id": 227, "word": "ところせし", "meanings": ["いっぱいだ・あふれるくらいだ", "窮屈だ・不自由だ", "おおげさだ・仰々しい"]},
+      {"id": 228, "word": "つつまし", "meanings": ["気がひける・気恥ずかしい"]},
+      {"id": 229, "word": "まさなし", "meanings": ["よくない・不都合だ", "見苦しい・みっともない"]},
+      {"id": 230, "word": "ねたし", "meanings": ["しゃくにさわる・憎らしい"]},
+      {"id": 231, "word": "まだし", "meanings": ["まだ時期が早い・時期尚早だ", "不十分だ・未熟だ"]},
+      {"id": 232, "word": "はしたなし", "meanings": ["不釣り合いだ", "無愛想だ", "はげしい・強い", "きまりが悪い・体裁が悪い"]},
+      {"id": 233, "word": "わりなし", "meanings": ["道理に合わない・無理だ", "並々ではない・はなはだしい", "耐えがたい・つらい", "しかたがない・やむをえない"]},
+      {"id": 234, "word": "ずちなし", "meanings": ["どうしようもない・しかたがない"]},
+      {"id": 235, "word": "あへなし", "meanings": ["あっけない・はりあいがない・（今さら）どうしようもない"]},
+      {"id": 236, "word": "くまなし", "meanings": ["暗い所がない・かげの部分がない", "行き届かないところがない・いたらないところがない"]},
+      {"id": 237, "word": "めざまし", "meanings": ["気にくわない・不愉快だ"]},
+      {"id": 238, "word": "こころづきなし", "meanings": ["気に入らない・気にくわない"]},
+      {"id": 239, "word": "ゆくりなし", "meanings": ["突然だ・思いがけない"]},
+      {"id": 240, "word": "あつし", "meanings": ["症状が重い・病弱である"]},
+      {"id": 241, "word": "あながちなり", "meanings": ["無理やりだ・強引だ", "むやみだ・はなはだしい"]},
+      {"id": 242, "word": "なめげなり", "meanings": ["無礼だ・無作法だ"]},
+      {"id": 243, "word": "なのめなり", "meanings": ["並一通りだ・ありきたりだ", "いい加減だ・おろそかだ"]},
+      {"id": 244, "word": "おぼろけなり", "meanings": ["並一通りだ・ありきたりだ", "並々ではない・格別だ"]},
+      {"id": 245, "word": "あやにくなり", "meanings": ["（思いに反して）ひどい・（思いに反して）はなはだしい"]},
+      {"id": 246, "word": "まめやかなり", "meanings": ["まじめだ・本気だ", "実生活向きだ・実用的だ", "本格的だ・本式だ"]},
+      {"id": 247, "word": "せちなり", "meanings": ["切実だ・身にしみる", "大切だ・切迫している", "（「せちに」の形で）ひたすら・いちずに"]},
+      {"id": 248, "word": "よそなり", "meanings": ["無縁だ・無関係だ"]},
+      {"id": 249, "word": "うちつけなり", "meanings": ["突然だ・だしぬけだ", "軽率だ・無礼だ"]},
+      {"id": 250, "word": "とみなり", "meanings": ["急だ", "（「とみに」の形で）すぐに"]},
+      {"id": 251, "word": "みそかなり", "meanings": ["ひそかだ"]},
+      {"id": 252, "word": "こまやかなり", "meanings": ["心を込めている・丁寧だ", "色が濃い", "繊細で美しい"]},
+      {"id": 253, "word": "らうたげなり", "meanings": ["かわいらしい・可憐だ"]},
+      {"id": 254, "word": "いうなり", "meanings": ["優美だ・優れている"]},
+      {"id": 255, "word": "うち", "meanings": ["宮中・内裏", "天皇・帝"]},
+      {"id": 256, "word": "うへ", "meanings": ["天皇・帝", "奥様・奥方", "御座所・貴人のいる所"]},
+      {"id": 257, "word": "しな", "meanings": ["身分・家柄"]},
+      {"id": 258, "word": "ふるさと", "meanings": ["古都・旧都", "なじみのある土地", "実家・わが家"]},
+      {"id": 259, "word": "こころばへ", "meanings": ["心遣い・配慮", "性格・性質", "趣・風情"]},
+      {"id": 260, "word": "ひま", "meanings": ["すき間", "絶え間", "すき・機会"]},
+      {"id": 261, "word": "ひがごと", "meanings": ["間違い・過ち"]},
+      {"id": 262, "word": "とが", "meanings": ["欠点・短所", "罪・過ち"]},
+      {"id": 263, "word": "そらごと", "meanings": ["嘘・偽り"]},
+      {"id": 264, "word": "せうそこ", "meanings": ["手紙・伝言", "訪問・来意を告げること"]},
+      {"id": 265, "word": "くもゐ", "meanings": ["宮中・都", "天上・空", "遠く離れた所・はるか遠い所"]},
+      {"id": 266, "word": "かしこまり", "meanings": ["お礼", "お詫び", "謹慎"]},
+      {"id": 267, "word": "よ・よのなか", "meanings": ["男女の仲・夫婦の仲"]},
+      {"id": 268, "word": "かぎり", "meanings": ["（人生の）最期・最後", "すべて・全部", "だけ・ばかり"]},
+      {"id": 269, "word": "ここら・そこら", "meanings": ["たくさん"]},
+      {"id": 270, "word": "かたみに", "meanings": ["たがいに"]},
+      {"id": 271, "word": "わざと", "meanings": ["わざわざ", "特別に・とりわけ", "（「わざとの」の形で）本格的な・本式の"]},
+      {"id": 272, "word": "うたて", "meanings": ["いやなことに・不快に"]},
+      {"id": 273, "word": "かねて", "meanings": ["前もって・前から", "（日数を示す語の下に付いて）〜前から"]},
+      {"id": 274, "word": "やをら", "meanings": ["そっと・静かに"]},
+      {"id": 275, "word": "よもすがら", "meanings": ["一晩中・夜通し"]},
+      {"id": 276, "word": "ゆめ・ゆめゆめ〜打消・禁止", "meanings": ["まったく〜ない・少しも〜ない", "決して〜（し）てはいけない・断じて〜（し）てはいけない"]},
+      {"id": 277, "word": "をさをさ〜打消", "meanings": ["ほとんど〜ない・めったに〜ない"]},
+      {"id": 278, "word": "あなかま", "meanings": ["しっ、静かに・ああ、うるさい"]},
+      {"id": 279, "word": "かちより", "meanings": ["歩いて・徒歩で"]},
+      {"id": 280, "word": "けしからず", "meanings": ["異様だ・変だ"]},
+      {"id": 281, "word": "おもひやる", "meanings": ["想像する・思いをはせる"]},
+      {"id": 282, "word": "おきつ", "meanings": ["あらかじめ決める・決めておく", "指図する・命令する"]},
+      {"id": 283, "word": "すまふ", "meanings": ["抵抗する・断る"]},
+      {"id": 284, "word": "さす", "meanings": ["閉める・鍵をかける", "途中で〜（する）のをやめる"]},
+      {"id": 285, "word": "しほたる", "meanings": ["涙で袖が濡れる・涙を流す"]},
+      {"id": 286, "word": "たばかる", "meanings": ["工夫する・一計を案じる", "だます・ごまかす"]},
+      {"id": 287, "word": "まつりごつ", "meanings": ["政治を行う"]},
+      {"id": 288, "word": "らうらうじ", "meanings": ["もの慣れている・才たけている", "気品がある・洗練されている"]},
+      {"id": 289, "word": "むくつけし", "meanings": ["不気味だ・気味が悪い"]},
+      {"id": 290, "word": "おほけなし", "meanings": ["身の程知らずだ・分不相応だ"]},
+      {"id": 291, "word": "いぶせし", "meanings": ["気が晴れない・気になる"]},
+      {"id": 292, "word": "しるし", "meanings": ["明白だ・明瞭だ", "（「〜もしるく」の形で）〜もそのとおりに・〜もてきめんに"]},
+      {"id": 293, "word": "こよなし", "meanings": ["格段である・格段の差がある", "格段に劣っている"]},
+      {"id": 294, "word": "くやし", "meanings": ["悔やまれる・後悔される"]},
+      {"id": 295, "word": "たのし", "meanings": ["裕福だ・豊かだ"]},
+      {"id": 296, "word": "おもはずなり", "meanings": ["思いがけない・意外だ"]},
+      {"id": 297, "word": "ことなり", "meanings": ["別である・ほかと違う", "（「こと＋名詞」の形で）違う〜・異なる〜"]},
+      {"id": 298, "word": "いろ", "meanings": ["情趣・風情", "恋愛・異性"]},
+      {"id": 299, "word": "こころ", "meanings": ["情趣を解する心・風流心"]},
+      {"id": 300, "word": "ゆゑ", "meanings": ["理由・わけ", "品格・由緒", "風情・趣"]},
+      {"id": 301, "word": "あない", "meanings": ["内情"]},
+      {"id": 302, "word": "さた", "meanings": ["評議・評定", "指図・命令", "処置・始末"]},
+      {"id": 303, "word": "やう", "meanings": ["わけ・事情", "手段・方法", "こと・様子"]},
+      {"id": 304, "word": "あらまし", "meanings": ["計画・予定・願い"]},
+      {"id": 305, "word": "いそぎ", "meanings": ["準備・用意"]},
+      {"id": 306, "word": "つま", "meanings": ["先・端", "きっかけ・糸口"]},
+      {"id": 307, "word": "はらから", "meanings": ["兄弟姉妹"]},
+      {"id": 308, "word": "けぢめ", "meanings": ["区別・違い"]},
+      {"id": 309, "word": "そのかみ", "meanings": ["その時", "その昔"]},
+      {"id": 310, "word": "ただびと", "meanings": ["臣下", "普通の貴族"]},
+      {"id": 311, "word": "をりふし", "meanings": ["ちょうどその時・折も折", "その時々・折々・季節"]},
+      {"id": 312, "word": "はやく", "meanings": ["以前・昔", "すでに・とっくに", "（「はやく〜けり」の形で）なんとまあ・実は"]},
+      {"id": 313, "word": "つくづくと", "meanings": ["しんみりと・しみじみと"]},
+      {"id": 314, "word": "せめて", "meanings": ["無理やり・しいて", "非常に・きわめて"]},
+      {"id": 315, "word": "さりとも", "meanings": ["いくらなんでも・それにしても"]},
+      {"id": 316, "word": "さて", "meanings": ["そのまま・そのような状態で", "（「さての」の形で）そのほかの・それ以外の"]},
+      {"id": 317, "word": "おほかた〜打消", "meanings": ["まったく〜じゃない・少しも〜ない"]},
+      {"id": 318, "word": "かまへて", "meanings": ["注意して・気をつけて", "ぜひとも", "決して"]},
+      {"id": 319, "word": "させる", "meanings": ["たいした・これといった"]},
+      {"id": 320, "word": "さはれ", "meanings": ["どうにでもなれ・ままよ"]},
+      {"id": 321, "word": "いとしもなし", "meanings": ["たいしたことはない"]},
+      {"id": 322, "word": "かずならず", "meanings": ["取るに足りない・物の数ではない"]},
+      {"id": 323, "word": "いかにぞや", "meanings": ["あまり感心しない・どんなものか"]},
+      {"id": 324, "word": "さればよ・さればこそ", "meanings": ["思ったとおりだ・案の定"]},
+      {"id": 325, "word": "よのつねなり", "meanings": ["ありきたりだ・普通だ", "月並みな表現だ"]},
+      {"id": 326, "word": "ただならず", "meanings": ["様子が普通ではない", "心が平静ではない", "（「ただならずなる」の形で）妊娠する・懐妊する"]},
+      {"id": 327, "word": "ものもおぼえず", "meanings": ["呆然としている・われを失っている", "道理をわきまえない"]},
+      {"id": 328, "word": "ひとやりならず", "meanings": ["他のせいではなく、自分の心からする"]},
+      {"id": 329, "word": "またのひ", "meanings": ["翌日・次の日"]},
+      {"id": 330, "word": "〜あへず", "meanings": ["最後まで〜しきれない"]}
+    ];
+
+    const TOTAL_WORDS = WORDS.length;
+    const CHUNK_SIZE = 25;
+    const SETS = [];
+    let chapterIdx = 1;
+    for (let start = 1; start <= TOTAL_WORDS; start += CHUNK_SIZE) {
+      const end = Math.min(start + CHUNK_SIZE - 1, TOTAL_WORDS);
+      SETS.push({
+        id: `set-${start}-${end}`,
+        chapterNum: chapterIdx++,
+        label: `${start}〜${end}`,
+        start,
+        end
+      });
+    }
+
+    const STORAGE_KEY_BOOKMARKS = "kobun330_bookmarks_v1";
+    const STORAGE_KEY_RESULTS = "kobun330_results_v1";
+    const STORAGE_KEY_SESSIONS = "kobun330_sessions_v1";
+
+    const state = {
+      viewMode: "lobby",
+      activeSetId: SETS[0].id,
+      listScopeId: "all",
+      selectedChapters: new Set(),
+      pendingResumeScopeId: null,
+      bookmarkOnly: false,
+      wrongOnly: false,
+      isShuffled: false,
+      isReversed: false,
+      isFlipped: false,
+      isCompleted: false,
+      isAnimatingSwipe: false,
+      currentIndex: 0,
+      deck: [],
+      bookmarks: loadBookmarks(),
+      results: loadResults(),
+      sessions: loadSessions(),
+      searchQuery: "",
+      redSheetMode: false,
+      redSheetTarget: "meaning",
+      revealedIds: new Set()
+    };
+
+    function loadBookmarks() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_BOOKMARKS);
+        if (!raw) return new Set();
+        const parsed = JSON.parse(raw);
+        return new Set(Array.isArray(parsed) ? parsed : []);
+      } catch (e) {
+        return new Set();
+      }
+    }
+
+    function saveBookmarks() {
+      try {
+        localStorage.setItem(STORAGE_KEY_BOOKMARKS, JSON.stringify([...state.bookmarks]));
+      } catch (e) {}
+    }
+
+    function loadResults() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_RESULTS);
+        if (!raw) return {};
+        const parsed = JSON.parse(raw);
+        return parsed && typeof parsed === "object" ? parsed : {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveResults() {
+      try {
+        localStorage.setItem(STORAGE_KEY_RESULTS, JSON.stringify(state.results));
+      } catch (e) {}
+    }
+
+    function loadSessions() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY_SESSIONS);
+        if (!raw) return {};
+        const parsed = JSON.parse(raw);
+        return parsed && typeof parsed === "object" ? parsed : {};
+      } catch (e) {
+        return {};
+      }
+    }
+
+    function saveSessions() {
+      try {
+        localStorage.setItem(STORAGE_KEY_SESSIONS, JSON.stringify(state.sessions));
+      } catch (e) {}
+    }
+
+    function saveCurrentSession() {
+      if (state.isCompleted || state.deck.length === 0 || state.currentIndex <= 0) {
+        if (state.isCompleted || state.currentIndex <= 0) {
+          delete state.sessions[state.activeSetId];
+          saveSessions();
+        }
+        return;
+      }
+      state.sessions[state.activeSetId] = {
+        deckIds: state.deck.map(w => w.id),
+        currentIndex: state.currentIndex,
+        isShuffled: state.isShuffled,
+        isReversed: state.isReversed,
+        bookmarkOnly: state.bookmarkOnly,
+        wrongOnly: state.wrongOnly,
+        updatedAt: Date.now()
+      };
+      saveSessions();
+    }
+
+    function clearSession(scopeId) {
+      if (state.sessions[scopeId]) {
+        delete state.sessions[scopeId];
+        saveSessions();
+      }
+    }
+
+    function getValidSession(scopeId) {
+      const sess = state.sessions[scopeId];
+      if (!sess || !Array.isArray(sess.deckIds) || sess.deckIds.length === 0) return null;
+      if (typeof sess.currentIndex !== "number" || sess.currentIndex <= 0 || sess.currentIndex >= sess.deckIds.length) {
+        return null;
+      }
+      return sess;
+    }
+
+    function formatScopeLabel(scopeId) {
+      if (scopeId === "all-330" || scopeId === "all") return "全330語 総復習";
+      if (scopeId === "bookmarks-all") return "ブックマーク";
+      if (scopeId === "wrong-all") return "間違えた単語";
+      if (scopeId.startsWith("custom:")) {
+        const nums = scopeId.slice(7).split(",").map(Number).filter(n => !isNaN(n)).sort((a, b) => a - b);
+        if (nums.length === SETS.length) return "全330語 総復習";
+        if (nums.length === 1) {
+          const s = SETS.find(x => x.chapterNum === nums[0]);
+          return s ? `第${s.chapterNum}章 (${s.label})` : `第${nums[0]}章`;
+        }
+        const isContiguous = nums.every((n, i) => i === 0 || n === nums[i - 1] + 1);
+        const totalCnt = getWordsByScopeId(scopeId).length;
+        if (isContiguous) {
+          return `第${nums[0]}〜${nums[nums.length - 1]}章 (${totalCnt}語)`;
+        }
+        const shortList = nums.length <= 4 ? nums.join("・") : `${nums.slice(0, 3).join("・")}ほか${nums.length}章`;
+        return `第${shortList}章 (${totalCnt}語)`;
+      }
+      const s = SETS.find(x => x.id === scopeId);
+      return s ? `第${s.chapterNum}章 (${s.label})` : "";
+    }
+
+    function formatNum(n) {
+      return `No. ${String(n).padStart(3, "0")}`;
+    }
+
+    function escapeHtml(str) {
+      return String(str)
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;")
+        .replace(/'/g, "&#39;");
+    }
+
+    let toastTimer = null;
+    function showToast(msg) {
+      const el = document.getElementById("toast");
+      el.textContent = msg;
+      el.classList.add("is-visible");
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        el.classList.remove("is-visible");
+      }, 1500);
+    }
+
+    function getWordsByScopeId(scopeId) {
+      if (scopeId === "all" || scopeId === "all-330") return WORDS.slice();
+      if (scopeId === "bookmarks-all") return WORDS.filter(w => state.bookmarks.has(w.id));
+      if (scopeId === "wrong-all") return WORDS.filter(w => state.results[w.id] === "wrong");
+      if (scopeId.startsWith("custom:")) {
+        const nums = new Set(scopeId.slice(7).split(",").map(Number).filter(n => !isNaN(n)));
+        const ranges = SETS.filter(s => nums.has(s.chapterNum));
+        return WORDS.filter(w => ranges.some(r => w.id >= r.start && w.id <= r.end));
+      }
+      const setObj = SETS.find(s => s.id === scopeId);
+      if (!setObj) return [];
+      return WORDS.filter(w => w.id >= setObj.start && w.id <= setObj.end);
+    }
+
+    function getBaseWordsForActiveSet() {
+      return getWordsByScopeId(state.activeSetId);
+    }
+
+    function getWordsForCurrentScope() {
+      let list = getBaseWordsForActiveSet();
+      if (state.activeSetId !== "bookmarks-all" && state.bookmarkOnly) {
+        list = list.filter(w => state.bookmarks.has(w.id));
+      }
+      if (state.activeSetId !== "wrong-all" && state.wrongOnly) {
+        list = list.filter(w => state.results[w.id] === "wrong");
+      }
+      return list;
+    }
+
+    function rebuildDeck(preserveCurrentId = false) {
+      const prevId = preserveCurrentId && state.deck[state.currentIndex]
+        ? state.deck[state.currentIndex].id
+        : null;
+
+      let list = getWordsForCurrentScope().slice();
+      if (state.isShuffled) {
+        for (let i = list.length - 1; i > 0; i--) {
+          const j = Math.floor(Math.random() * (i + 1));
+          [list[i], list[j]] = [list[j], list[i]];
+        }
+      }
+      state.deck = list;
+      state.isCompleted = false;
+
+      if (prevId !== null) {
+        const idx = state.deck.findIndex(w => w.id === prevId);
+        state.currentIndex = idx >= 0 ? idx : Math.min(state.currentIndex, Math.max(0, state.deck.length - 1));
+      } else {
+        state.currentIndex = 0;
+      }
+      state.isFlipped = false;
+    }
+
+    function startFreshCardSession(scopeId) {
+      clearSession(scopeId);
+      state.activeSetId = scopeId;
+      state.bookmarkOnly = false;
+      state.wrongOnly = false;
+      rebuildDeck(false);
+      switchView("card");
+    }
+
+    function resumeSavedCardSession(scopeId) {
+      const sess = getValidSession(scopeId);
+      if (!sess) {
+        startFreshCardSession(scopeId);
+        return;
+      }
+      const wordMap = new Map(WORDS.map(w => [w.id, w]));
+      let restoredDeck = sess.deckIds.map(id => wordMap.get(id)).filter(Boolean);
+      if (scopeId === "wrong-all" || scopeId === "bookmarks-all") {
+        const liveIds = new Set(getWordsByScopeId(scopeId).map(w => w.id));
+        restoredDeck = restoredDeck.filter(w => liveIds.has(w.id));
+      }
+      if (restoredDeck.length === 0) {
+        startFreshCardSession(scopeId);
+        return;
+      }
+      state.activeSetId = scopeId;
+      state.deck = restoredDeck;
+      state.currentIndex = Math.min(sess.currentIndex, restoredDeck.length - 1);
+      state.isShuffled = !!sess.isShuffled;
+      state.isReversed = !!sess.isReversed;
+      state.bookmarkOnly = !!sess.bookmarkOnly;
+      state.wrongOnly = !!sess.wrongOnly;
+      state.isFlipped = false;
+      state.isCompleted = false;
+      switchView("card");
+    }
+
+    function openResumeModal(scopeId, sess) {
+      state.pendingResumeScopeId = scopeId;
+      const label = formatScopeLabel(scopeId);
+      document.getElementById("resume-modal-title").textContent = `${label}`;
+      document.getElementById("resume-modal-desc").textContent =
+        `前回の続きがあります（${sess.currentIndex + 1} / ${sess.deckIds.length} 枚目から）。どちらで始めますか？`;
+      document.getElementById("btn-resume-continue").textContent = `途中から再開（${sess.currentIndex + 1}枚目から）`;
+      document.getElementById("resume-modal").classList.remove("hidden");
+    }
+
+    function closeResumeModal() {
+      state.pendingResumeScopeId = null;
+      document.getElementById("resume-modal").classList.add("hidden");
+    }
+
+    function openChapterInCard(scopeId) {
+      const sess = getValidSession(scopeId);
+      if (sess) {
+        openResumeModal(scopeId, sess);
+      } else {
+        startFreshCardSession(scopeId);
+      }
+    }
+
+    function openChapterInList(scopeId, redSheet = false) {
+      state.listScopeId = scopeId;
+      state.redSheetMode = redSheet;
+      state.revealedIds.clear();
+      switchView("list");
+    }
+
+    function renderMultiChapterPicker() {
+      const chipsEl = document.getElementById("multi-chapter-chips");
+      chipsEl.innerHTML = SETS.map(s => {
+        const active = state.selectedChapters.has(s.chapterNum);
+        return `<button type="button" data-chip-chap="${s.chapterNum}" class="chapter-chip ${active ? "is-selected" : ""}">${s.chapterNum}章</button>`;
+      }).join("");
+
+      chipsEl.querySelectorAll(".chapter-chip").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const num = Number(btn.getAttribute("data-chip-chap"));
+          if (state.selectedChapters.has(num)) state.selectedChapters.delete(num);
+          else state.selectedChapters.add(num);
+          renderMultiChapterPicker();
+        });
+      });
+
+      const startBtn = document.getElementById("btn-multi-start");
+      const all330Badge = document.getElementById("all330-resume-badge");
+      const all330Sess = getValidSession("all-330");
+      if (all330Sess) {
+        all330Badge.textContent = `途中 ${all330Sess.currentIndex + 1}/${all330Sess.deckIds.length}`;
+        all330Badge.classList.remove("hidden");
+      } else {
+        all330Badge.classList.add("hidden");
+      }
+
+      if (state.selectedChapters.size === 0) {
+        startBtn.disabled = true;
+        startBtn.textContent = "章を選択してください";
+      } else {
+        const sorted = [...state.selectedChapters].sort((a, b) => a - b);
+        const scopeId = sorted.length === SETS.length ? "all-330" : `custom:${sorted.join(",")}`;
+        const cnt = getWordsByScopeId(scopeId).length;
+        const sess = getValidSession(scopeId);
+        startBtn.disabled = false;
+        startBtn.textContent = sess
+          ? `選択した${sorted.length}章（${cnt}語）で再開 / 開始`
+          : `選択した${sorted.length}章（${cnt}語）でカード学習`;
+      }
+    }
+
+    function renderLobbyView() {
+      const totalWrong = WORDS.filter(w => state.results[w.id] === "wrong").length;
+      const totalBm = WORDS.filter(w => state.bookmarks.has(w.id)).length;
+
+      document.getElementById("lobby-wrong-badge").textContent = `${totalWrong}個`;
+      document.getElementById("lobby-bm-badge").textContent = `${totalBm}個`;
+      renderMultiChapterPicker();
+
+      const grid = document.getElementById("lobby-chapters-grid");
+      grid.innerHTML = SETS.map(s => {
+        const words = WORDS.filter(w => w.id >= s.start && w.id <= s.end);
+        const totalInSet = words.length;
+        const correctCnt = words.filter(w => state.results[w.id] === "correct").length;
+        const wrongCnt = words.filter(w => state.results[w.id] === "wrong").length;
+        const bmCnt = words.filter(w => state.bookmarks.has(w.id)).length;
+        const correctPct = totalInSet > 0 ? (correctCnt / totalInSet) * 100 : 0;
+        const wrongPct = totalInSet > 0 ? (wrongCnt / totalInSet) * 100 : 0;
+        const sess = getValidSession(s.id);
+
+        return `
+          <div class="chapter-card">
+            <div>
+              <div class="chapter-head">
+                <div style="display:flex;align-items:center;gap:6px;">
+                  <span class="chapter-pill">第${s.chapterNum}章</span>
+                  ${sess ? `<span class="resume-pill tabular-nums">途中 ${sess.currentIndex + 1}/${sess.deckIds.length}</span>` : ""}
+                </div>
+                <span class="chapter-stat tabular-nums">${correctCnt} / ${totalInSet} 正解</span>
+              </div>
+              <div class="chapter-mid">
+                <div class="chapter-range">${s.label}</div>
+                <div class="chapter-badges tabular-nums">
+                  ${wrongCnt > 0 ? `<span style="color:var(--red);">×${wrongCnt}</span>` : ""}
+                  ${bmCnt > 0 ? `<span style="color:var(--amber);">★${bmCnt}</span>` : ""}
+                </div>
+              </div>
+              <div class="bar-track">
+                <div class="bar-green" style="width:${correctPct.toFixed(1)}%"></div>
+                <div class="bar-red" style="width:${wrongPct.toFixed(1)}%"></div>
+              </div>
+            </div>
+            <div class="btn-row">
+              <button type="button" data-open-card="${s.id}" class="lobby-open-card btn btn-sm btn-flex btn-indigo">カード</button>
+              <button type="button" data-open-redsheet="${s.id}" class="lobby-open-redsheet btn btn-sm btn-red-soft">赤シート</button>
+              <button type="button" data-open-list="${s.id}" class="lobby-open-list btn btn-sm btn-neutral">一覧</button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      grid.querySelectorAll(".lobby-open-card").forEach(btn => {
+        btn.addEventListener("click", () => openChapterInCard(btn.getAttribute("data-open-card")));
+      });
+      grid.querySelectorAll(".lobby-open-redsheet").forEach(btn => {
+        btn.addEventListener("click", () => openChapterInList(btn.getAttribute("data-open-redsheet"), true));
+      });
+      grid.querySelectorAll(".lobby-open-list").forEach(btn => {
+        btn.addEventListener("click", () => openChapterInList(btn.getAttribute("data-open-list"), false));
+      });
+    }
+
+    function renderToolbar() {
+      const rangeLabel = document.getElementById("current-range-label");
+      const bmFilterBtn = document.getElementById("btn-bookmark-filter");
+      const bmCountEl = document.getElementById("filter-bm-count");
+      const wrongFilterBtn = document.getElementById("btn-wrong-filter");
+      const wrongCountEl = document.getElementById("filter-wrong-count");
+      const shuffleBtn = document.getElementById("btn-shuffle");
+      const shuffleLabel = document.getElementById("shuffle-label");
+      const reverseBtn = document.getElementById("btn-reverse");
+      const reverseLabel = document.getElementById("reverse-label");
+
+      const baseWords = getBaseWordsForActiveSet();
+
+      rangeLabel.textContent = formatScopeLabel(state.activeSetId);
+      bmFilterBtn.classList.toggle("hidden", state.activeSetId === "bookmarks-all");
+
+      if (state.activeSetId !== "bookmarks-all") {
+        const setBmCount = baseWords.filter(w => state.bookmarks.has(w.id)).length;
+        bmCountEl.textContent = String(setBmCount);
+        bmFilterBtn.classList.toggle("active-amber", state.bookmarkOnly);
+      }
+
+      if (state.activeSetId === "wrong-all") {
+        wrongFilterBtn.classList.add("hidden");
+      } else {
+        wrongFilterBtn.classList.remove("hidden");
+        const setWrongCount = baseWords.filter(w => state.results[w.id] === "wrong").length;
+        wrongCountEl.textContent = String(setWrongCount);
+        wrongFilterBtn.classList.toggle("active-red", state.wrongOnly);
+      }
+
+      shuffleBtn.classList.toggle("active-indigo", state.isShuffled);
+      shuffleLabel.textContent = state.isShuffled ? "シャッフル" : "番号順";
+
+      reverseBtn.classList.toggle("active-vermilion", state.isReversed);
+      reverseLabel.textContent = state.isReversed ? "意味→単語" : "単語→意味";
+    }
+
+    function updateBookmarkIcon(btnEl, isBookmarked) {
+      const svg = btnEl.querySelector("svg");
+      btnEl.classList.toggle("is-bm", isBookmarked);
+      svg.setAttribute("fill", isBookmarked ? "#D97706" : "none");
+      svg.setAttribute("stroke", isBookmarked ? "#D97706" : "currentColor");
+    }
+
+    function updateStatusBadge(el, status) {
+      el.classList.remove("hidden", "status-badge-ok", "status-badge-ng");
+      if (status === "correct") {
+        el.textContent = "○ 正解";
+        el.classList.add("status-badge-ok");
+      } else if (status === "wrong") {
+        el.textContent = "× 不正解";
+        el.classList.add("status-badge-ng");
+      } else {
+        el.textContent = "";
+        el.classList.add("hidden");
+      }
+    }
+
+    function renderStatsBar() {
+      const scopeWords = getBaseWordsForActiveSet();
+      const correctCount = scopeWords.filter(w => state.results[w.id] === "correct").length;
+      const wrongCount = scopeWords.filter(w => state.results[w.id] === "wrong").length;
+      document.getElementById("stat-correct").textContent = String(correctCount);
+      document.getElementById("stat-wrong").textContent = String(wrongCount);
+    }
+
+    function resetSwipeTransform() {
+      const wrap = document.getElementById("card-swipe-wrap");
+      const stampR = document.getElementById("swipe-stamp-right");
+      const stampL = document.getElementById("swipe-stamp-left");
+      wrap.classList.remove("is-dragging");
+      wrap.style.transform = "";
+      wrap.style.opacity = "";
+      stampR.style.opacity = "0";
+      stampL.style.opacity = "0";
+    }
+
+    function renderCardView() {
+      renderToolbar();
+      renderStatsBar();
+
+      const cardArea = document.getElementById("card-area");
+      const controls = document.getElementById("card-controls");
+      const emptyState = document.getElementById("empty-state");
+      const completeState = document.getElementById("complete-state");
+      const progressBar = document.getElementById("progress-bar");
+      const progressText = document.getElementById("progress-text");
+
+      if (state.deck.length === 0) {
+        cardArea.classList.add("hidden");
+        controls.classList.add("hidden");
+        completeState.classList.add("hidden");
+        emptyState.classList.remove("hidden");
+        progressBar.style.width = "0%";
+        progressText.textContent = "0 / 0";
+
+        const emptyTitle = document.getElementById("empty-title");
+        const emptyDesc = document.getElementById("empty-desc");
+        if (state.activeSetId === "wrong-all" || state.wrongOnly) {
+          emptyTitle.textContent = "間違えた単語はありません";
+          emptyDesc.textContent = "カードを左にスライド（× 不正解）すると、ここに復習用として自動で集まります。";
+        } else {
+          emptyTitle.textContent = "ブックマークされた単語がありません";
+          emptyDesc.textContent = "カードの右上にあるブックマークアイコンを押すと、ここに集まります。";
+        }
+        return;
+      }
+
+      if (state.isCompleted) {
+        cardArea.classList.add("hidden");
+        controls.classList.add("hidden");
+        emptyState.classList.add("hidden");
+        completeState.classList.remove("hidden");
+
+        progressBar.style.width = "100%";
+        progressText.textContent = `${state.deck.length} / ${state.deck.length}`;
+
+        const correctInDeck = state.deck.filter(w => state.results[w.id] === "correct").length;
+        const wrongInDeck = state.deck.filter(w => state.results[w.id] === "wrong").length;
+        document.getElementById("complete-correct").textContent = String(correctInDeck);
+        document.getElementById("complete-wrong").textContent = String(wrongInDeck);
+
+        const chapterTag = document.getElementById("complete-chapter-tag");
+        const activeSetObj = SETS.find(s => s.id === state.activeSetId);
+        chapterTag.textContent = formatScopeLabel(state.activeSetId);
+
+        const completeTitle = document.getElementById("complete-title");
+        if ((state.activeSetId === "wrong-all" || state.wrongOnly) && wrongInDeck === 0) {
+          completeTitle.textContent = "間違えた単語をすべて克服しました！";
+        } else if (wrongInDeck === 0) {
+          completeTitle.textContent = "全問正解です！お見事！";
+        } else {
+          completeTitle.textContent = "この章のチェックが完了しました";
+        }
+
+        const retryWrongBtn = document.getElementById("btn-retry-wrong");
+        retryWrongBtn.textContent = `間違えた ${wrongInDeck}語 をすぐ復習する`;
+        retryWrongBtn.classList.toggle("hidden", wrongInDeck === 0);
+
+        const nextChapBtn = document.getElementById("btn-next-chapter");
+        if (activeSetObj) {
+          const nextSet = SETS.find(s => s.chapterNum === activeSetObj.chapterNum + 1);
+          if (nextSet) {
+            nextChapBtn.textContent = `次の章へ（第${nextSet.chapterNum}章 ${nextSet.label}）`;
+            nextChapBtn.setAttribute("data-next-set", nextSet.id);
+            nextChapBtn.classList.remove("hidden");
+          } else {
+            nextChapBtn.classList.add("hidden");
+          }
+        } else {
+          nextChapBtn.classList.add("hidden");
+        }
+
+        const wrongWords = state.deck.filter(w => state.results[w.id] === "wrong");
+        const wrongSec = document.getElementById("complete-wrong-section");
+        const wrongListEl = document.getElementById("complete-wrong-list");
+        if (wrongWords.length > 0) {
+          wrongSec.classList.remove("hidden");
+          wrongListEl.innerHTML = wrongWords.map(w => `
+            <div class="wrong-mini-item">
+              <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;">
+                <span class="word-num-tag tabular-nums">${formatNum(w.id)}</span>
+                <span class="font-serif-jp" style="font-size:18px;font-weight:700;">${escapeHtml(w.word)}</span>
+              </div>
+              <div style="font-size:15px;color:var(--ink-sub);line-height:1.55;">${w.meanings.map((m, i) => `${"①②③④⑤"[i] || (i + 1) + "."}${escapeHtml(m)}`).join(" / ")}</div>
+            </div>
+          `).join("");
+        } else {
+          wrongSec.classList.add("hidden");
+          wrongListEl.innerHTML = "";
+        }
+        return;
+      }
+
+      cardArea.classList.remove("hidden");
+      controls.classList.remove("hidden");
+      emptyState.classList.add("hidden");
+      completeState.classList.add("hidden");
+      resetSwipeTransform();
+
+      const item = state.deck[state.currentIndex];
+      const total = state.deck.length;
+      const pct = Math.round(((state.currentIndex + 1) / total) * 100);
+      progressBar.style.width = `${pct}%`;
+      progressText.textContent = `${state.currentIndex + 1} / ${total}`;
+
+      document.getElementById("flashcard").classList.toggle("is-flipped", state.isFlipped);
+
+      const isBm = state.bookmarks.has(item.id);
+      updateBookmarkIcon(document.getElementById("front-bm-btn"), isBm);
+      updateBookmarkIcon(document.getElementById("back-bm-btn"), isBm);
+
+      const status = state.results[item.id];
+      updateStatusBadge(document.getElementById("front-status-badge"), status);
+      updateStatusBadge(document.getElementById("back-status-badge"), status);
+
+      document.getElementById("front-num").textContent = formatNum(item.id);
+      document.getElementById("back-num").textContent = formatNum(item.id);
+
+      const frontSideTag = document.getElementById("front-side-tag");
+      const backSideTag = document.getElementById("back-side-tag");
+      const frontMain = document.getElementById("front-main");
+      const backWordRef = document.getElementById("back-word-ref");
+      const backMeanings = document.getElementById("back-meanings");
+
+      if (!state.isReversed) {
+        frontSideTag.textContent = "古文単語";
+        backSideTag.textContent = "意味";
+        frontMain.textContent = item.word;
+        frontMain.className = "front-main-word font-serif-jp";
+        backWordRef.textContent = item.word;
+        backMeanings.innerHTML = item.meanings.map((m, idx) => `
+          <li class="meaning-item">
+            <span class="meaning-num">${idx + 1}</span>
+            <span>${escapeHtml(m)}</span>
+          </li>
+        `).join("");
+      } else {
+        frontSideTag.textContent = "意味から答える";
+        backSideTag.textContent = "古文単語";
+        frontMain.textContent = item.meanings.map((m, i) => ("①②③④⑤"[i] || (i + 1) + ".") + " " + m).join(" / ");
+        frontMain.className = "front-main-meaning";
+        backWordRef.textContent = "正解の古文単語";
+        backMeanings.innerHTML = `<li class="back-answer-word font-serif-jp">${escapeHtml(item.word)}</li>`;
+      }
+
+      document.getElementById("btn-prev").disabled = state.currentIndex <= 0;
+      document.getElementById("btn-next").disabled = state.currentIndex >= total - 1;
+    }
+
+    function renderListScopeSelect() {
+      const sel = document.getElementById("list-scope-select");
+      const wrongCount = WORDS.filter(w => state.results[w.id] === "wrong").length;
+      const bmCount = WORDS.filter(w => state.bookmarks.has(w.id)).length;
+
+      let options = `
+        <option value="all">すべての単語（全${WORDS.length}語）</option>
+        <option value="wrong-all">× 間違えた単語（${wrongCount}語）</option>
+        <option value="bookmarks-all">★ ブックマーク（${bmCount}語）</option>
+      `;
+      for (const s of SETS) {
+        const cnt = WORDS.filter(w => w.id >= s.start && w.id <= s.end).length;
+        options += `<option value="${s.id}">第${s.chapterNum}章：${s.label}（${cnt}語）</option>`;
+      }
+      sel.innerHTML = options;
+      sel.value = state.listScopeId;
+    }
+
+    function renderListView() {
+      renderListScopeSelect();
+      const container = document.getElementById("list-container");
+      const modeListBtn = document.getElementById("btn-mode-list");
+      const modeRedBtn = document.getElementById("btn-mode-redsheet");
+      const redBar = document.getElementById("redsheet-bar");
+      const targetBtn = document.getElementById("btn-redsheet-target");
+      const toggleBtn = document.getElementById("btn-toggle-all-meanings");
+
+      modeListBtn.classList.toggle("is-list-active", !state.redSheetMode);
+      modeRedBtn.classList.toggle("is-red-active", state.redSheetMode);
+      redBar.classList.toggle("hidden", !state.redSheetMode);
+      if (state.redSheetMode) {
+        targetBtn.textContent = state.redSheetTarget === "meaning" ? "隠す対象：意味" : "隠す対象：単語";
+      }
+
+      const q = state.searchQuery.trim().toLowerCase();
+      let items = getWordsByScopeId(state.listScopeId);
+      if (q) {
+        items = items.filter(w =>
+          String(w.id).includes(q) ||
+          w.word.toLowerCase().includes(q) ||
+          w.meanings.some(m => m.toLowerCase().includes(q))
+        );
+      }
+
+      document.getElementById("list-count-badge").textContent = `${items.length}語`;
+
+      const allRevealed = items.length > 0 && items.every(w => state.revealedIds.has(w.id));
+      toggleBtn.textContent = allRevealed ? "すべて隠す" : "すべてめくる";
+
+      if (items.length === 0) {
+        container.innerHTML = `
+          <div class="state-card state-card-dashed" style="font-size:12px;color:var(--ink-muted);">
+            該当する単語がありません。上のプルダウンで別の章を選ぶか、検索条件を変更してみてください。
+          </div>
+        `;
+        return;
+      }
+
+      container.innerHTML = items.map(item => {
+        const isBm = state.bookmarks.has(item.id);
+        const isWrong = state.results[item.id] === "wrong";
+        const isRevealed = state.revealedIds.has(item.id);
+        const maskWord = state.redSheetMode && state.redSheetTarget === "word";
+        const maskMeaning = state.redSheetMode && state.redSheetTarget === "meaning";
+
+        const meaningsContent = item.meanings.map((m, i) =>
+          `<span class="meaning-chunk"><span class="meaning-circle">${"①②③④⑤"[i] || (i + 1) + "."}</span>${escapeHtml(m)}</span>`
+        ).join("");
+
+        const leftWordHtml = maskWord
+          ? `<button type="button" data-reveal-id="${item.id}" class="reveal-btn red-sheet-btn red-sheet-btn-word font-serif-jp ${isRevealed ? "red-sheet-revealed" : "red-sheet-mask"}">${escapeHtml(item.word)}</button>`
+          : `<button type="button" data-jump-id="${item.id}" title="この単語をカードで開く" class="jump-btn word-jump-btn font-serif-jp">${escapeHtml(item.word)}</button>`;
+
+        const rightMeaningHtml = maskMeaning
+          ? `<button type="button" data-reveal-id="${item.id}" class="reveal-btn red-sheet-btn ${isRevealed ? "red-sheet-revealed" : "red-sheet-mask"}">${meaningsContent}</button>`
+          : `<div class="meaning-plain">${meaningsContent}</div>`;
+
+        return `
+          <div class="word-row ${isWrong ? "is-wrong" : ""}">
+            <div class="word-col-left">
+              <span class="word-num-tag tabular-nums">${String(item.id).padStart(3, "0")}</span>
+              ${leftWordHtml}
+            </div>
+            <div class="word-col-right">${rightMeaningHtml}</div>
+            <div class="row-actions">
+              <button type="button" data-wrong-id="${item.id}" title="${isWrong ? "間違えたマークを解除" : "間違えた単語にマーク"}" aria-label="間違えた単語マーク切替"
+                class="list-wrong-btn row-wrong-btn ${isWrong ? "is-wrong" : ""}">×</button>
+              <button type="button" data-bm-id="${item.id}" aria-label="ブックマーク切替"
+                class="list-bm-btn row-bm-btn ${isBm ? "is-bm" : ""}">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="${isBm ? "#D97706" : "none"}" stroke="${isBm ? "#D97706" : "currentColor"}" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      container.querySelectorAll(".list-wrong-btn").forEach(btn => {
+        btn.addEventListener("click", () => toggleWrongMark(Number(btn.getAttribute("data-wrong-id"))));
+      });
+      container.querySelectorAll(".list-bm-btn").forEach(btn => {
+        btn.addEventListener("click", () => toggleBookmark(Number(btn.getAttribute("data-bm-id"))));
+      });
+      container.querySelectorAll(".reveal-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = Number(btn.getAttribute("data-reveal-id"));
+          if (state.revealedIds.has(id)) state.revealedIds.delete(id);
+          else state.revealedIds.add(id);
+          renderListView();
+        });
+      });
+      container.querySelectorAll(".jump-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          const id = Number(btn.getAttribute("data-jump-id"));
+          const setObj = SETS.find(s => id >= s.start && id <= s.end);
+          if (state.listScopeId === "wrong-all" || state.listScopeId === "bookmarks-all") {
+            state.activeSetId = state.listScopeId;
+          } else if (setObj) {
+            state.activeSetId = setObj.id;
+          }
+          state.bookmarkOnly = false;
+          state.wrongOnly = false;
+          rebuildDeck(false);
+          const idx = state.deck.findIndex(w => w.id === id);
+          if (idx >= 0) state.currentIndex = idx;
+          switchView("card");
+        });
+      });
+    }
+
+    function toggleBookmark(wordId) {
+      if (state.bookmarks.has(wordId)) {
+        state.bookmarks.delete(wordId);
+        showToast(`${formatNum(wordId)} のブックマークを解除しました`);
+      } else {
+        state.bookmarks.add(wordId);
+        showToast(`${formatNum(wordId)} をブックマークしました`);
+      }
+      saveBookmarks();
+      if (state.activeSetId === "bookmarks-all" || state.bookmarkOnly) rebuildDeck(true);
+      renderAll();
+    }
+
+    function toggleWrongMark(wordId) {
+      if (state.results[wordId] === "wrong") {
+        delete state.results[wordId];
+        showToast(`${formatNum(wordId)} の間違いマークを解除しました`);
+      } else {
+        state.results[wordId] = "wrong";
+        showToast(`${formatNum(wordId)} を「間違えた単語」に追加しました`);
+      }
+      saveResults();
+      if (state.activeSetId === "wrong-all" || state.wrongOnly) rebuildDeck(true);
+      renderAll();
+    }
+
+    function judgeCurrentCard(resultType) {
+      if (state.isAnimatingSwipe || state.isCompleted || state.deck.length === 0) return;
+      const item = state.deck[state.currentIndex];
+      if (!item) return;
+
+      state.isAnimatingSwipe = true;
+      state.results[item.id] = resultType;
+      saveResults();
+
+      const wrap = document.getElementById("card-swipe-wrap");
+      const stampR = document.getElementById("swipe-stamp-right");
+      const stampL = document.getElementById("swipe-stamp-left");
+
+      wrap.classList.remove("is-dragging");
+      if (resultType === "correct") {
+        stampR.style.opacity = "1";
+        stampL.style.opacity = "0";
+        wrap.style.transform = "translateX(120%) rotate(14deg)";
+      } else {
+        stampL.style.opacity = "1";
+        stampR.style.opacity = "0";
+        wrap.style.transform = "translateX(-120%) rotate(-14deg)";
+      }
+      wrap.style.opacity = "0";
+
+      setTimeout(() => {
+        state.isAnimatingSwipe = false;
+        if (state.currentIndex < state.deck.length - 1) {
+          state.currentIndex++;
+          state.isFlipped = false;
+          saveCurrentSession();
+          resetSwipeTransform();
+          triggerCardAnimate();
+          renderAll();
+        } else {
+          state.isCompleted = true;
+          state.isFlipped = false;
+          clearSession(state.activeSetId);
+          resetSwipeTransform();
+          renderAll();
+        }
+      }, 220);
+    }
+
+    function switchView(mode) {
+      state.viewMode = mode;
+      const tabs = [
+        { id: "tab-lobby", key: "lobby", view: "view-lobby" },
+        { id: "tab-card", key: "card", view: "view-card" },
+        { id: "tab-list", key: "list", view: "view-list" }
+      ];
+      tabs.forEach(t => {
+        const btn = document.getElementById(t.id);
+        const viewEl = document.getElementById(t.view);
+        const active = t.key === mode;
+        btn.setAttribute("aria-selected", active ? "true" : "false");
+        btn.classList.toggle("is-active", active);
+        viewEl.classList.toggle("hidden", !active);
+      });
+      renderAll();
+    }
+
+    function triggerCardAnimate() {
+      const card = document.getElementById("card-area");
+      card.classList.remove("card-animate");
+      void card.offsetWidth;
+      card.classList.add("card-animate");
+    }
+
+    function goNext() {
+      if (state.currentIndex < state.deck.length - 1) {
+        state.currentIndex++;
+        state.isFlipped = false;
+        saveCurrentSession();
+        triggerCardAnimate();
+        renderCardView();
+      }
+    }
+
+    function goPrev() {
+      if (state.isCompleted && state.deck.length > 0) {
+        state.isCompleted = false;
+        state.isFlipped = false;
+        saveCurrentSession();
+        renderCardView();
+        return;
+      }
+      if (state.currentIndex > 0) {
+        state.currentIndex--;
+        state.isFlipped = false;
+        saveCurrentSession();
+        triggerCardAnimate();
+        renderCardView();
+      }
+    }
+
+    function flipCard() {
+      if (state.deck.length === 0 || state.isCompleted) return;
+      state.isFlipped = !state.isFlipped;
+      document.getElementById("flashcard").classList.toggle("is-flipped", state.isFlipped);
+    }
+
+    function renderAll() {
+      if (state.viewMode === "lobby") renderLobbyView();
+      else if (state.viewMode === "card") renderCardView();
+      else renderListView();
+    }
+
+    // Swipe Physics (iPadOS / Narrow-Window Safe: Touch + Mouse)
+    let dragActive = false, dragMoved = false, dragStartX = 0, dragStartY = 0, dragStartTime = 0, currentDx = 0, suppressNextClick = false;
+    const swipeWrap = document.getElementById("card-swipe-wrap");
+    const stampRight = document.getElementById("swipe-stamp-right");
+    const stampLeft = document.getElementById("swipe-stamp-left");
+
+    function getSwipeThreshold() {
+      const w = swipeWrap.offsetWidth || 300;
+      return Math.min(64, Math.max(38, Math.round(w * 0.18)));
+    }
+
+    function beginDrag(x, y) {
+      if (state.isAnimatingSwipe || state.isCompleted || state.deck.length === 0) return false;
+      dragActive = true;
+      dragMoved = false;
+      dragStartX = x;
+      dragStartY = y;
+      dragStartTime = Date.now();
+      currentDx = 0;
+      return true;
+    }
+
+    function moveDrag(x, y, onHorizontal) {
+      if (!dragActive) return;
+      const dx = x - dragStartX;
+      const dy = y - dragStartY;
+      if (!dragMoved && Math.abs(dx) < 6 && Math.abs(dy) < 6) return;
+      if (!dragMoved) {
+        if (Math.abs(dy) > Math.abs(dx) * 1.6) {
+          dragActive = false;
+          return;
+        }
+        dragMoved = true;
+        swipeWrap.classList.add("is-dragging");
+      }
+      if (onHorizontal) onHorizontal();
+      currentDx = dx;
+      const threshold = getSwipeThreshold();
+      const rotateDeg = Math.max(-15, Math.min(15, dx * 0.07));
+      swipeWrap.style.transform = `translateX(${dx}px) rotate(${rotateDeg}deg)`;
+      const progress = Math.min(1, Math.abs(dx) / threshold);
+      if (dx > 8) {
+        stampRight.style.opacity = String(progress);
+        stampLeft.style.opacity = "0";
+      } else if (dx < -8) {
+        stampLeft.style.opacity = String(progress);
+        stampRight.style.opacity = "0";
+      } else {
+        stampRight.style.opacity = "0";
+        stampLeft.style.opacity = "0";
+      }
+    }
+
+    function endDrag(isCancel = false) {
+      if (!dragActive) return;
+      dragActive = false;
+      if (!dragMoved) return;
+      suppressNextClick = true;
+      setTimeout(() => { suppressNextClick = false; }, 120);
+
+      const threshold = getSwipeThreshold();
+      const elapsed = Date.now() - dragStartTime;
+      const isQuickFlick = elapsed < 260 && Math.abs(currentDx) >= 26;
+      const effectiveThreshold = isCancel ? threshold * 0.75 : threshold;
+
+      if (currentDx >= effectiveThreshold || (isQuickFlick && currentDx > 0)) {
+        judgeCurrentCard("correct");
+      } else if (currentDx <= -effectiveThreshold || (isQuickFlick && currentDx < 0)) {
+        judgeCurrentCard("wrong");
+      } else {
+        resetSwipeTransform();
+      }
+    }
+
+    // Touch Events (iOS / iPadOS WKWebView & Safari: prevents OS mid-swipe cancellation)
+    swipeWrap.addEventListener("touchstart", (e) => {
+      if (e.touches.length !== 1 || e.target.closest(".bm-toggle-btn")) return;
+      beginDrag(e.touches[0].clientX, e.touches[0].clientY);
+    }, { passive: true });
+
+    swipeWrap.addEventListener("touchmove", (e) => {
+      if (!dragActive || e.touches.length !== 1) return;
+      moveDrag(e.touches[0].clientX, e.touches[0].clientY, () => {
+        if (e.cancelable) e.preventDefault();
+      });
+    }, { passive: false });
+
+    swipeWrap.addEventListener("touchend", () => endDrag(false), { passive: true });
+    swipeWrap.addEventListener("touchcancel", () => endDrag(true), { passive: true });
+
+    // Mouse Events (Desktop drag)
+    swipeWrap.addEventListener("mousedown", (e) => {
+      if (e.button !== 0 || e.target.closest(".bm-toggle-btn")) return;
+      beginDrag(e.clientX, e.clientY);
+    });
+    window.addEventListener("mousemove", (e) => {
+      if (!dragActive) return;
+      moveDrag(e.clientX, e.clientY, null);
+    });
+    window.addEventListener("mouseup", () => {
+      if (dragActive) endDrag(false);
+    });
+
+    // Listeners
+    document.getElementById("btn-brand-home").addEventListener("click", () => switchView("lobby"));
+    document.getElementById("tab-lobby").addEventListener("click", () => switchView("lobby"));
+    document.getElementById("tab-card").addEventListener("click", () => switchView("card"));
+    document.getElementById("tab-list").addEventListener("click", () => switchView("list"));
+    document.getElementById("btn-card-back-lobby").addEventListener("click", () => switchView("lobby"));
+    document.getElementById("btn-complete-home").addEventListener("click", () => switchView("lobby"));
+    document.getElementById("btn-empty-home").addEventListener("click", () => switchView("lobby"));
+
+    document.getElementById("btn-lobby-all-redsheet").addEventListener("click", () => openChapterInList("all", true));
+    document.getElementById("btn-lobby-all-list").addEventListener("click", () => openChapterInList("all", false));
+    document.getElementById("btn-lobby-wrong-card").addEventListener("click", () => openChapterInCard("wrong-all"));
+    document.getElementById("btn-lobby-wrong-redsheet").addEventListener("click", () => openChapterInList("wrong-all", true));
+    document.getElementById("btn-lobby-wrong-list").addEventListener("click", () => openChapterInList("wrong-all", false));
+    document.getElementById("btn-lobby-bm-card").addEventListener("click", () => openChapterInCard("bookmarks-all"));
+    document.getElementById("btn-lobby-bm-redsheet").addEventListener("click", () => openChapterInList("bookmarks-all", true));
+    document.getElementById("btn-lobby-bm-list").addEventListener("click", () => openChapterInList("bookmarks-all", false));
+
+    document.getElementById("btn-lobby-all330-card").addEventListener("click", () => openChapterInCard("all-330"));
+    document.getElementById("btn-multi-select-all").addEventListener("click", () => {
+      SETS.forEach(s => state.selectedChapters.add(s.chapterNum));
+      renderMultiChapterPicker();
+    });
+    document.getElementById("btn-multi-clear").addEventListener("click", () => {
+      state.selectedChapters.clear();
+      renderMultiChapterPicker();
+    });
+    document.getElementById("btn-multi-start").addEventListener("click", () => {
+      if (state.selectedChapters.size === 0) return;
+      const sorted = [...state.selectedChapters].sort((a, b) => a - b);
+      const scopeId = sorted.length === SETS.length ? "all-330" : `custom:${sorted.join(",")}`;
+      openChapterInCard(scopeId);
+    });
+
+    document.getElementById("btn-resume-continue").addEventListener("click", () => {
+      const id = state.pendingResumeScopeId;
+      closeResumeModal();
+      if (id) resumeSavedCardSession(id);
+    });
+    document.getElementById("btn-resume-restart").addEventListener("click", () => {
+      const id = state.pendingResumeScopeId;
+      closeResumeModal();
+      if (id) startFreshCardSession(id);
+    });
+    document.getElementById("btn-resume-cancel").addEventListener("click", closeResumeModal);
+    document.getElementById("resume-modal").addEventListener("click", (e) => {
+      if (e.target.id === "resume-modal") closeResumeModal();
+    });
+
+    document.getElementById("flashcard").addEventListener("click", (e) => {
+      if (suppressNextClick || e.target.closest(".bm-toggle-btn")) return;
+      flipCard();
+    });
+    document.getElementById("flashcard").addEventListener("keydown", (e) => {
+      if (e.key === "Enter" || e.key === " ") { e.preventDefault(); flipCard(); }
+    });
+    document.querySelectorAll(".bm-toggle-btn").forEach(btn => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        const item = state.deck[state.currentIndex];
+        if (item) toggleBookmark(item.id);
+      });
+    });
+
+    document.getElementById("btn-correct").addEventListener("click", () => judgeCurrentCard("correct"));
+    document.getElementById("btn-wrong").addEventListener("click", () => judgeCurrentCard("wrong"));
+    document.getElementById("btn-flip").addEventListener("click", flipCard);
+    document.getElementById("btn-next").addEventListener("click", goNext);
+    document.getElementById("btn-prev").addEventListener("click", goPrev);
+
+    document.getElementById("btn-reset-status").addEventListener("click", () => {
+      const scopeWords = getBaseWordsForActiveSet();
+      scopeWords.forEach(w => { delete state.results[w.id]; });
+      saveResults();
+      clearSession(state.activeSetId);
+      state.wrongOnly = false;
+      rebuildDeck(false);
+      showToast("この範囲の正解・不正解をリセットしました");
+      renderAll();
+    });
+
+    document.getElementById("btn-retry-wrong").addEventListener("click", () => {
+      if (state.activeSetId !== "wrong-all") state.wrongOnly = true;
+      rebuildDeck(false);
+      renderAll();
+    });
+    document.getElementById("btn-next-chapter").addEventListener("click", (e) => {
+      const nextId = e.currentTarget.getAttribute("data-next-set");
+      if (nextId) openChapterInCard(nextId);
+    });
+    document.getElementById("btn-retry-all").addEventListener("click", () => {
+      state.wrongOnly = false;
+      rebuildDeck(false);
+      renderAll();
+    });
+    document.getElementById("btn-bookmark-filter").addEventListener("click", () => {
+      state.bookmarkOnly = !state.bookmarkOnly;
+      rebuildDeck(false);
+      saveCurrentSession();
+      renderAll();
+    });
+    document.getElementById("btn-wrong-filter").addEventListener("click", () => {
+      state.wrongOnly = !state.wrongOnly;
+      rebuildDeck(false);
+      saveCurrentSession();
+      renderAll();
+    });
+    document.getElementById("btn-shuffle").addEventListener("click", () => {
+      state.isShuffled = !state.isShuffled;
+      rebuildDeck(false);
+      saveCurrentSession();
+      showToast(state.isShuffled ? "シャッフルしました" : "番号順に戻しました");
+      renderAll();
+    });
+    document.getElementById("btn-reverse").addEventListener("click", () => {
+      state.isReversed = !state.isReversed;
+      state.isFlipped = false;
+      saveCurrentSession();
+      renderAll();
+    });
+    document.getElementById("btn-empty-reset").addEventListener("click", () => {
+      state.activeSetId = SETS[0].id;
+      state.bookmarkOnly = false;
+      state.wrongOnly = false;
+      rebuildDeck(false);
+      renderAll();
+    });
+
+    document.getElementById("list-scope-select").addEventListener("change", (e) => {
+      state.listScopeId = e.target.value;
+      renderListView();
+    });
+    document.getElementById("list-search").addEventListener("input", (e) => {
+      state.searchQuery = e.target.value;
+      renderListView();
+    });
+    document.getElementById("btn-mode-list").addEventListener("click", () => {
+      state.redSheetMode = false;
+      state.revealedIds.clear();
+      renderListView();
+    });
+    document.getElementById("btn-mode-redsheet").addEventListener("click", () => {
+      state.redSheetMode = true;
+      state.revealedIds.clear();
+      renderListView();
+    });
+    document.getElementById("btn-redsheet-target").addEventListener("click", () => {
+      state.redSheetTarget = state.redSheetTarget === "meaning" ? "word" : "meaning";
+      state.revealedIds.clear();
+      renderListView();
+    });
+    document.getElementById("btn-toggle-all-meanings").addEventListener("click", () => {
+      const items = getWordsByScopeId(state.listScopeId);
+      const allRevealed = items.length > 0 && items.every(w => state.revealedIds.has(w.id));
+      if (allRevealed) state.revealedIds.clear();
+      else items.forEach(w => state.revealedIds.add(w.id));
+      renderListView();
+    });
+
+    document.addEventListener("keydown", (e) => {
+      if (state.viewMode !== "card") return;
+      if (e.target.tagName === "INPUT" || e.target.tagName === "TEXTAREA" || e.target.tagName === "SELECT") return;
+      if (e.key === "ArrowRight") { e.preventDefault(); judgeCurrentCard("correct"); }
+      else if (e.key === "ArrowLeft") { e.preventDefault(); judgeCurrentCard("wrong"); }
+      else if (e.key === " " && document.activeElement !== document.getElementById("flashcard")) { e.preventDefault(); flipCard(); }
+      else if (e.key.toLowerCase() === "b") { const item = state.deck[state.currentIndex]; if (item) toggleBookmark(item.id); }
+      else if (e.key.toLowerCase() === "z") { e.preventDefault(); goPrev(); }
+    });
+
+    rebuildDeck(false);
+    switchView("lobby");
+  </script>
+</body>
+</html>
